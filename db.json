@@ -1,0 +1,1731 @@
+{
+    "java":[
+        {
+        "id": 1,
+      "category": "Java Introduction",
+      "topic": "Java Introduction",
+      "description": "Java is a high-level, object-oriented, and platform-independent programming language used to build secure and scalable applications.",
+      "code": "class Hello {\n public static void main(String[] args){\n  System.out.println(\"Hello Java\");\n }\n}",
+      "output": "Hello Java",
+      "explanation": "Every Java program starts execution from the main() method. This program prints a message to the console.jvm lodes the class and calls the main method to run the program."
+        
+    },
+    
+    {
+      "id": 2,
+      "category": "Java Setup",
+      "topic": "Java Installation",
+      "description": "Installing the Java Development Kit (JDK) and setting up the environment variables.",
+        "code": "1. Download the JDK from the official Oracle website or OpenJDK.\n2. Install the JDK by following the installation instructions for your operating system.\n3. Set the JAVA_HOME environment variable to point to the JDK installation directory.\n4. Add the JDK's bin directory to your system's PATH variable.",
+        "output": "N/A",
+        "explanation": "Setting up the JDK and environment variables allows you to compile and run Java programs from the command line or any IDE."
+    },
+    {
+        "id":3,
+        "category": "Variables",
+        "topic": "Java Variables",
+        "description": "Variables are used to store data values in Java,variables  also called named memory locations. they diffrent types of variables in java are: if if decleare in class lavel thoes are called static varibles we cann call this varibles any where in the class, if we decleare varibles in method lavel thoes are called instance varibles we can call this varibles only in the method. by  usiing object we can call this varibles ",
+        "code": "int age = 25; // \"int\" is data type age is var name \"=\" means assigning and \"25\" means the value \nString name = \"John\";",
+        "output": "age = 25, name = John",
+        "explanation": "In Java, variables must be declared with a type before they can be used. The example shows declaring an integer variable 'age' and a string variable 'name'."
+    },
+
+      {
+        "id":4,
+        "category": "Data Types",
+        "topic": "Java Data Types",
+        "description": "Java has two main categories of data types: primitive and reference. Primitive data types include int, char, boolean, etc., while reference data types include objects and arrays.",
+        "code": "int number = 10; // Primitive data type\nString text = \"Hello\"; // Reference data type",
+        "output": "number = 10, text = Hello",
+        "explanation": "Primitive data types store simple values directly, while reference data types store references to objects in memory."
+      },
+      {
+        "id":5,
+        "category": "Operators",
+        "topic": "Java Operators",
+        "description": "Operators are symbols that perform operations on variables and values. Common operators include arithmetic are used to perfrom the mathamatical caluclations , comparison ared used compare the values , and logical operators are used to Logical operators are used to combine multiple boolean expressions or conditions and return a boolean result (true or false). They are fundamental for controlling program flow in decision-making statements.",
+        "code": "int a = 10;\nint b = 5;\nSystem.out.println(a + b); // Addition operator\nSystem.out.println(a > b); // Greater than operator",
+        "output": "15, true",
+        "explanation": "In this example, the '+' operator adds two integers, and the '>' operator compares them."
+      },
+      {
+        "id":6,
+        "category": "TypeCasting",
+        "topic": "Java Type Casting",
+        "description": "Type casting is the process of converting one data type to another. It can be done implicitly (automatic) or explicitly (manual).",
+        "code": "int number = 10;\nfloat floatNumber = number; // Implicit casting\nint anotherNumber = (int) floatNumber; // Explicit casting",
+        "output": "floatNumber = 10.0, anotherNumber = 10",
+        "explanation": "In this example, implicit casting automatically converts an integer to a float, while explicit casting manually converts a float back to an integer."
+      },
+      {
+        "id":7,
+        "category": "Wrapper Classes",
+        "topic": "Java Wrapper Classes",
+        "description": "Wrapper classes provide a way to use primitive data types as objects. Each primitive data type has a corresponding wrapper class (e.g., int has Integer, char has Character).",
+        "code": "int number = 10;\nInteger integerNumber = number; // Autoboxing\nint anotherNumber = integerNumber; // Unboxing",
+        "output": "integerNumber = 10, anotherNumber = 10",
+        "explanation": "In this example, autoboxing converts an int to an Integer object, and unboxing converts an Integer back to an int."
+      },
+      {
+        "id":8,
+        "category": "Input/Output Or Scanner Class",
+        "topic": "Java Input and Output",
+        "description": "Java provides various classes for input and output operations, such as Scanner for reading input and System.out for printing output.",
+        "code": "import java.util.Scanner;\n\nScanner scanner = new Scanner(System.in);\nSystem.out.print(\"Enter your name: \");\nString name = scanner.nextLine();\nSystem.out.println(\"Hello, \" + name + \"!\");",
+        "output": "Enter your name: John\nHello, John!",
+        "explanation": "In this example, the Scanner class is used to read user input from the console, and System.out.println is used to print a greeting message."
+      },
+      {
+       "id":9,
+       "category":"if-else",
+       "topic":"Java if-else Statement",
+         "description":"The if-else statement is used to execute a block of code based on a condition. If the condition is true, the code inside the if block is executed; otherwise, the code inside the else block is executed.",
+            "code":"int number = 10;\nif(number > 0){\n System.out.println(\"The number is positive.\");\n}else{\n System.out.println(\"The number is not positive.\");\n}",
+            "output":"The number is positive.",
+            "explanation":"In this example, the if-else statement checks if the number is greater than zero and prints the appropriate message based on the condition."
+      },
+      {
+        "id":10,
+        "category":"elese if ladder",
+        "topic":"Java else if ladder",
+        "description":"The else if ladder is used to check multiple conditions. If the first condition is false, it checks the next condition, and so on.",
+        "code":"int number = 10;\nif(number > 0){\n System.out.println(\"The number is positive.\");\n}else if(number < 0){\n System.out.println(\"The number is negative.\");\n}else{\n System.out.println(\"The number is zero.\");\n}",
+        "output":"The number is positive.",
+        "explanation":"In this example, the else if ladder checks multiple conditions and prints the appropriate message based on the value of the number."
+      },
+      {
+        "id":11,
+        "category":"switch statement",
+        "topic":"Java switch Statement",
+        "description":"The switch statement is used to execute one block of code among multiple options based on the value of a variable note we must use break statements while using switch.",
+        "code":"int day = 3;\nswitch(day){\n case 1:\n  System.out.println(\"Monday\");\n  break;\n case 2:\n  System.out.println(\"Tuesday\");\n  break;\n case 3:\n  System.out.println(\"Wednesday\");\n  break;\n default:\n  System.out.println(\"Invalid day\");\n}",
+        "output":"Wednesday",
+        "explanation":"In this example, the switch statement checks the value of the 'day' variable and prints the corresponding day of the week."
+      },
+        {
+            "id":12,
+            "category":"For loops",
+            "topic":"Java For Loops",
+            "description":"Loops are used to execute a block of code repeatedly until a certain condition is met.if we know how many times we want to repeat the loop. for loop is used",
+            "code":"for(int i = 1; i <= 5; i++){\n System.out.println(\"Iteration: \" + i);\n}",
+            "output":"Iteration: 1\nIteration: 2\nIteration: 3\nIteration: 4\nIteration: 5",
+            "explanation":"In this example, a for loop is used to print the iteration number from 1 to 5."
+        },
+        {
+            "id":13,
+            "category":"While loops",
+            "topic":"Java While Loops",
+            "description":"The while loop repeatedly executes a block of code as long as a specified condition is true. if we dont know how many times we want to repeat the loop. while loop is used",
+            "code":"int i = 1;\nwhile(i <= 5){\n System.out.println(\"Iteration: \" + i);\n i++;\n}",
+            "output":"Iteration: 1\nIteration: 2\nIteration: 3\nIteration: 4\nIteration: 5",
+            "explanation":"In this example, a while loop is used to print the iteration number from 1 to 5. if dont increment the value of i it will become infinite loop"
+        },
+        {
+            "id":14,
+            "category":"Do-While loops",
+            "topic":"Java Do-While Loops",
+            "description":"The do-while loop is similar to the while loop, but it guarantees that the block of code is executed at least once before checking the condition.",
+            "code":"int i = 1;\ndo{\n System.out.println(\"Iteration: \" + i);\n i++;\n}while(i <= 5);",
+            "output":"Iteration: 1\nIteration: 2\nIteration: 3\nIteration: 4\nIteration: 5",
+            "explanation":"In this example, a do-while loop is used to print the iteration number from 1 to 5. The code inside the do block is executed first, and then the condition is checked."
+        },
+        {
+          "id":15,
+            "category":"Arrays",
+            "topic":"Java Arrays",
+            "description":"An array is a data structure that can hold multiple values of the same data  type. Arrays are used to store collections of data in a single variable,Arrays are fixed in size we can declare the size of array at the time of declaration they are two ways to declare an array in java one is by using the new keyword and another is by using the array literal syntax.",  
+            "code":"int[] numbers = new int[5]; // Declaring an array of integers with size 5\nnumbers[0] = 10;\nnumbers[1] = 20;\nnumbers[2] = 30;\nnumbers[3] = 40;\nnumbers[4] = 50;\n\nfor(int i = 0; i < numbers.length; i++){\n System.out.println(\"Element at index \" + i + \": \" + numbers[i]);\n}",
+            "output":"Element at index 0: 10\nElement at index 1: 20\nElement at index 2: 30\nElement at index 3: 40\nElement at index 4: 50",
+            "explanation":"In this example, an array of integers is declared and initialized with values. A for loop is used to iterate through the array and print each element along with its index."
+        },
+        {
+            "id":16,
+                "category":"Methods",
+                "topic":"Java Methods",
+                "description":"A method is a block of code that performs a specific task. Methods are used to organize code into reusable and manageable sections. they help in code reusability and modular programming, methods are two types: static and instance, static methods belong to the class and can be called without creating an instance of the class, instance methods belong to an object and can only be called on an instance of the class.",
+                "code":"public class Main {\n // Method declaration\n public static void greet(String name) {\n  System.out.println(\"Hello, \" + name + \"!\");\n }\n\n public static void main(String[] args) {\n  // Method call\n  greet(\"Alice\");\n  greet(\"Bob\");\n }\n}",
+                "output":"Hello, Alice!\nHello, Bob!",
+                "explanation":"In this example, a method named 'greet' is declared to print a greeting message. The method is called twice from the main method with different names as arguments."
+        },
+        {
+            "id":17,
+            "category":"Constructors",
+            "topic":"Java Constructors",
+            "description":"A constructor is a special method that is called when an object of a class is created. Constructors are used to initialize the object's properties and allocate resources. they have the same name as the class and do not have a return type.",
+            "code":"public class Person {\n String name;\n int age;\n\n // Constructor\n public Person(String name, int age) {\n  this.name = name;\n  this.age = age;\n }\n\n public void displayInfo() {\n  System.out.println(\"Name: \" + name + \", Age: \" + age);\n }\n\n public static void main(String[] args) {\n  // Creating objects using the constructor\n  Person person1 = new Person(\"Alice\", 30);\n  Person person2 = new Person(\"Bob\", 25);\n\n  person1.displayInfo();\n  person2.displayInfo();\n }\n}",
+            "output":"Name: Alice, Age: 30\nName: Bob, Age: 25",
+            "explanation":"In this example, a constructor is defined in the 'Person' class to initialize the 'name' and 'age' properties. Two objects of the 'Person' class are created using the constructor, and their information is displayed using the 'displayInfo' method."    
+        } ,
+        {
+            "id":18,
+            "category":"Strings",
+            "topic":"Java Strings", 
+            "description":"A string is a sequence of characters used to represent text in Java. Strings are objects of the String class and provide various methods for manipulating and working with text data, in Java String are immutable,Strings are Stored in the heap memory .",
+            "code":"String message = \"Hello, World!\";\nSystem.out.println(\"Message: \" + message);\nSystem.out.println(\"Length: \" + message.length());\nSystem.out.println(\"Uppercase: \" + message.toUpperCase());",
+            "output":"Message: Hello, World!\nLength: 13\nUppercase: HELLO, WORLD!",
+            "explanation":"In this example, a string variable 'message' is declared and initialized. Various string methods are used to get the length of the string and convert it to uppercase."
+        }  ,
+        {
+            "id":19,
+            "category":"StringBuilder",
+            "topic":"Java StringBuilder",
+            "description":"StringBuilder is a mutable sequence of characters that allows for efficient modification of strings. Unlike the String class, which creates a new object for every modification, StringBuilder modifies the existing object, making it more efficient for scenarios involving frequent string manipulations.",
+            "code":"StringBuilder sb = new StringBuilder(\"Hello\");\nsb.append(\", World!\");\nSystem.out.println(\"StringBuilder: \" + sb.toString());\nsb.replace(0, 5, \"Hi\");\nSystem.out.println(\"Modified StringBuilder: \" + sb.toString());",
+            "output":"StringBuilder: Hello, World!\nModified StringBuilder: Hi, World!",
+            "explanation":"In this example, a StringBuilder object is created and modified using the append and replace methods. The changes are made directly to the existing object without creating new instances."
+        },
+        {
+            "id":20,
+            "category":"StringBuffer",
+            "topic":"Java StringBuffer",
+            "description":"StringBuffer is a thread-safe, mutable sequence of characters that allows for efficient modification of strings. It is similar to StringBuilder but is synchronized, making it suitable for use in multi-threaded environments where multiple threads may access and modify the same string data concurrently.",
+            "code":"StringBuffer sb = new StringBuffer(\"Hello\");\nsb.append(\", World!\");\nSystem.out.println(\"StringBuffer: \" + sb.toString());\nsb.replace(0, 5, \"Hi\");\nSystem.out.println(\"Modified StringBuffer: \" + sb.toString());",
+            "output":"StringBuffer: Hello, World!\nModified StringBuffer: Hi, World!",
+            "explanation":"In this example, a StringBuffer object is created and modified using the append and replace methods. The changes are made directly to the existing object, and StringBuffer ensures thread safety during modifications."
+        },
+        {
+            "id":21,
+            "category":"Classes",
+            "topic":"Java Classes",
+            "description":"A class is a blueprint for creating objects in Java. It defines the properties (attributes) and behaviors (methods) that the objects of the class will have. Classes are used to encapsulate data and functionality, promoting code reusability and modular programming.",
+            "code":"public class Car {\n // Properties\n String color;\n String model;\n\n // Constructor\n public Car(String color, String model) {\n  this.color = color;\n  this.model = model;\n }\n\n // Method\n public void displayInfo() {\n  System.out.println(\"Car Model: \" + model + \", Color: \" + color);\n }\n\n public static void main(String[] args) {\n  // Creating an object of the Car class\n  Car myCar = new Car(\"Red\", \"Toyota\");\n  myCar.displayInfo();\n }\n}",
+            "output":"Car Model: Toyota, Color: Red",
+            "explanation":"In this example, a class named 'Car' is defined with properties for color and model, a constructor to initialize these properties, and a method to display the car's information. An object of the 'Car' class is created in the main method, and its information is displayed."
+        },
+        {
+            "id":22,
+            "category":"Objects",
+            "topic":"Java Objects",
+            "description":"An object is an instance of a class in Java. It represents a specific entity that has its own state (attributes) and behavior (methods). Objects are created using the 'new' keyword followed by the class constructor.",
+            "code":"public class Dog {\n // Property\n String name;\n\n // Constructor\n public Dog(String name) {\n  this.name = name;\n }\n\n // Method\n public void bark() {\n  System.out.println(name + \" says Woof!\");\n }\n\n public static void main(String[] args) {\n  // Creating an object of the Dog class\n  Dog myDog = new Dog(\"Buddy\");\n  myDog.bark();\n }\n}",
+            "output":"Buddy says Woof!",
+            "explanation":"In this example, a class named 'Dog' is defined with a property for the dog's name, a constructor to initialize the name, and a method to make the dog bark. An object of the 'Dog' class is created in the main method, and the bark method is called to display the dog's bark message."    
+        },
+        {
+            "id":23,
+            "category":"This keyword",
+            "topic":"Java This Keyword",    
+            "description":"The 'this' keyword in Java is a reference variable that refers to the current object. It is commonly used to differentiate between instance variables and parameters with the same name, to call other constructors in the same class, and to pass the current object as a parameter to methods.",
+            "code":"public class Student {\n int id;\n String name;\n\n //  Constructor\n public Student(int id, String name) {\n  this.id = id; // 'this' refers to the instance variable\n  this.name = name;\n }\n\n public void displayInfo() {\n  System.out.println(\"ID: \" + this.id + \", Name: \" + this.name);\n }\n\n public static void main(String[] args) {\n  Student student = new Student(1, \"Alice\");\n  student.displayInfo();\n }\n}",
+            "output":"ID: 1, Name: Alice",
+            "explanation":"In this example, the 'this' keyword is used in the constructor to distinguish between the instance variables and the parameters. It is also used in the displayInfo method to refer to the current object's properties."
+        },
+        {
+            "id":24,
+            "category":"Encapsulation",
+            "topic":"Java Encapsulation",
+            "description":"Encapsulation is a fundamental principle of object-oriented programming that restricts direct access to an object's data and methods. It is achieved by declaring class variables as private and providing public getter and setter methods to access and modify the data. Encapsulation helps in maintaining data integrity and promotes modularity.",
+            "code":"public class BankAccount {\n private double balance;\n\n // Getter method\n public double getBalance() {\n  return balance;\n }\n\n // Setter method\n public void deposit(double amount) {\n  if(amount > 0) {\n   balance += amount;\n  }\n }\n\n public static void main(String[] args) {\n  BankAccount account = new BankAccount();\n  account.deposit(1000);\n  System.out.println(\"Account Balance: \" + account.getBalance());\n }\n}",
+            "output":"Account Balance: 1000.0",
+            "explanation":"In this example, the 'BankAccount' class encapsulates the 'balance' variable by declaring it as private. Public getter and setter methods are provided to access and modify the balance, ensuring that the balance can only be changed through the deposit method, which includes validation."
+        },
+        {
+            "id":25,
+            "category":"Inheritance",
+            "topic":"Java Inheritance", 
+            "description":"Inheritance is a fundamental concept of object-oriented programming that allows a new class (subclass or derived class) to inherit properties and behaviors (methods) from an existing class (superclass or base class). Inheritance promotes code reusability and establishes a hierarchical relationship between classes, they are several types of inheritance in Java,they are single, multiple, multilevel, hierarchical and hybrid inheritance,in java it is not supported multiple inheritance,but we can achieve by using interfaces.",
+            "code":"// Superclass\nclass Animal {\n void eat() {\n  System.out.println(\"This animal eats food.\");\n }\n}\n\n// Subclass\nclass Dog extends Animal {\n void bark() {\n  System.out.println(\"The dog barks.\");\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  Dog myDog = new Dog();\n  myDog.eat(); // Inherited method from Animal class\n  myDog.bark(); // Method from Dog class\n }\n}",
+            "output":"This animal eats food.\nThe dog barks.",  
+            "explanation":"In this example, the 'Dog' class inherits from the 'Animal' class using the 'extends' keyword. The 'Dog' class can access the 'eat' method from the 'Animal' class, demonstrating inheritance and code reusability."
+
+        },
+        {
+            "id":26,
+            "category":"Polymorphism",
+            "topic":"Java Polymorphism",
+            "description":"Polymorphism is a core concept of object-oriented programming that allows objects of different classes to be treated as objects of a common superclass. It enables a single interface to represent different underlying forms (data types). In Java, polymorphism is primarily achieved through method overriding and method overloading,method overloading is also known as compile-time polymorphism,it will happen with in tha same class,method overriding is also known as runtime polymorphism it will happen with diffrent cls or child cls @ovveride .",
+            "code":"// Superclass\nclass Animal {\n void sound() {\n  System.out.println(\"Animal makes a sound\");\n }\n}\n\n// Subclass Dog\nclass Dog extends Animal {\n @Override\n void sound() {\n  System.out.println(\"Dog barks\");\n }\n}\n\n// Subclass Cat\nclass Cat extends Animal {\n @Override\n void sound() {\n  System.out.println(\"Cat meows\");\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  Animal myDog = new Dog(); // Upcasting\n  Animal myCat = new Cat(); // Upcasting\n\n  myDog.sound(); // Outputs: Dog barks\n  myCat.sound(); // Outputs: Cat meows\n }\n}",
+            "output":"Dog barks\nCat meows",    
+            "explanation":"In this example, the 'Animal' class has a method 'sound' that is overridden in the 'Dog' and 'Cat' subclasses. When the 'sound' method is called on the 'Animal' reference, the appropriate subclass method is executed, demonstrating polymorphism through method overriding."
+        },
+        {
+            "id":27,
+            "category":"Abstraction",
+            "topic":"Java Abstraction",
+            "description":"Abstraction is a fundamental principle of object-oriented programming that focuses on hiding the complex implementation details and exposing only the essential features of an object. In Java, abstraction is achieved using abstract classes and interfaces. Abstract classes can have both abstract methods (without implementation) and concrete methods (with implementation), while interfaces can only have abstract methods (until Java 8, which introduced default and static methods). Abstraction helps in reducing complexity and increasing code reusability.",
+            "code":"// Abstract class\nabstract class Shape {\n abstract void draw(); // Abstract method\n\n void display() { // Concrete method\n  System.out.println(\"Displaying shape\");\n }\n}\n\n// Subclass Circle\nclass Circle extends Shape {\n @Override\n void draw() {\n  System.out.println(\"Drawing a circle\");\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  Shape myShape = new Circle();\n  myShape.draw(); // Calls the overridden method\n  myShape.display(); // Calls the concrete method\n }\n}",
+            "output":"Drawing a circle\nDisplaying shape",    
+            "explanation":"In this example, the 'Shape' abstract class defines an abstract method 'draw' and a concrete method 'display'. The 'Circle' class extends 'Shape' and provides an implementation for the 'draw' method. The main method demonstrates abstraction by using a 'Shape' reference to call the methods."
+        },
+        {
+            "id":28,
+            "category":"Interfaces",
+            "topic":"Java Interfaces",
+            "description":"An interface in Java is a reference type that defines a contract for classes to implement. It can contain abstract methods (without implementation), default methods (with implementation), and static methods. Interfaces are used to achieve abstraction and multiple inheritance in Java, as a class can implement multiple interfaces. They help in defining common behaviors that can be shared across different classes.",
+            "code":"// Interface\ninterface Animal {\n void sound(); // Abstract method\n}\n\n// Class Dog implementing the Animal interface\nclass Dog implements Animal {\n @Override\n public void sound() {\n  System.out.println(\"Dog barks\");\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  Animal myDog = new Dog();\n  myDog.sound(); // Calls the implemented method\n }\n}",
+            "output":"Dog barks",    
+            "explanation":"In this example, the 'Animal' interface defines an abstract method 'sound'. The 'Dog' class implements the 'Animal' interface and provides an implementation for the 'sound' method. The main method demonstrates the use of the interface by creating an 'Animal' reference to a 'Dog' object and calling the 'sound' method."
+        },
+        {
+            "id":29,
+            "category":"Extends and Super(),impliments",
+            "topic":"Java Extends, Super() and Implements",
+            "description":"In Java, the 'extends' keyword is used to create a subclass that inherits properties and methods from a superclass. The 'super()' keyword is used to call the constructor of the superclass from the subclass or Parent class    , allowing the subclass to initialize inherited properties. The 'implements' keyword is used by a class to implement an interface, providing concrete implementations for the abstract methods defined in the interface.",
+            "code":"// Superclass\nclass Animal {\n String name;\n\n // Constructor\n public Animal(String name) {\n  this.name = name;\n }\n\n void displayInfo() {\n  System.out.println(\"Animal Name: \" + name);\n }\n}\n\n// Subclass Dog extending Animal\nclass Dog extends Animal {\n // Constructor\n public Dog(String name) {\n  super(name); // Calling superclass constructor\n }\n\n void bark() {\n  System.out.println(name + \" says Woof!\");\n }\n}\n\n// Interface\ninterface Pet {\n void play(); // Abstract method\n}\n\n// Class Cat implementing the Pet interface\nclass Cat implements Pet {\n @Override\n public void play() {\n  System.out.println(\"Cat is playing\");\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  Dog myDog = new Dog(\"Buddy\");\n  myDog.displayInfo(); // Inherited method\n  myDog.bark(); // Dog method\n\n  Cat myCat = new Cat();\n  myCat.play(); // Implemented method from Pet interface\n }\n}",
+            "output":"Animal Name: Buddy\nBuddy says Woof!\nCat is playing",
+            "explanation":"In this example, the 'Dog' class extends the 'Animal' class and uses 'super()' to call the superclass constructor. The 'Cat' class implements the 'Pet' interface and provides an implementation for the 'play' method. The main method demonstrates inheritance and interface implementation."
+        },
+        {
+            "id":30,
+            "category":"Packages",
+            "topic":"Java Packages",
+            "description":"A package in Java is a namespace that organizes a set of related classes and interfaces. It helps in avoiding name conflicts and controlling access to classes. Packages can be built-in (like java.util) or user-defined. To use classes from a package, you can import them using the 'import' statement.",
+            "code":"// Creating a package named 'mypackage'\npackage mypackage;\n\n// Class inside the package\npublic class MyClass {\n public void displayMessage() {\n  System.out.println(\"Hello from MyClass in mypackage!\");\n }\n}\n\n// Main class to use the package\nimport mypackage.MyClass;\n\npublic class Main {\n public static void main(String[] args) {\n  MyClass myClass = new MyClass();\n  myClass.displayMessage();\n }\n}",
+            "output":"Hello from MyClass in mypackage!",
+            "explanation":"In this example, a package named 'mypackage' is created containing the 'MyClass' class. The main class imports 'MyClass' from the package and uses it to display a message."
+        },
+        {
+            "id":31,
+            "category":"Exception Handling",
+            "topic":"Java Exception Handling",
+            "description":"Exception handling in Java is a mechanism that allows developers to handle runtime errors gracefully without crashing the program. It is achieved using the try-catch-finally blocks. The 'try' block contains code that may throw an exception, the 'catch' block handles the exception, and the 'finally' block contains code that will always execute regardless of whether an exception occurred or not.",
+            "code":"public class Main {\n public static void main(String[] args) {\n  try {\n   int result = 10 / 0; // This will throw ArithmeticException\n   System.out.println(\"Result: \" + result);\n  } catch (ArithmeticException e) {\n   System.out.println(\"Error: Division by zero is not allowed.\");\n  } finally {\n   System.out.println(\"Execution completed.\");\n  }\n }\n}",
+            "output":"Error: Division by zero is not allowed.\nExecution completed.",
+            "explanation":"In this example, the code inside the 'try' block attempts to divide by zero, which throws an ArithmeticException. The 'catch' block handles the exception by printing an error message, and the 'finally' block executes to indicate that execution is complete."
+        },
+        {
+            "id":32,
+            "category":"File Handling",
+            "topic":"Java File Handling",   
+            "description":"File handling in Java involves reading from and writing to files using classes from the java.io package. Commonly used classes include File, FileReader, FileWriter, BufferedReader, and BufferedWriter. File handling allows developers to store data persistently and manipulate files on the filesystem.",
+            "code":"import java.io.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Writing to a file\n  try (BufferedWriter writer = new BufferedWriter(new FileWriter(\"example.txt\"))) {\n   writer.write(\"Hello, World!\\n\");\n   writer.write(\"This is a sample file.\");\n  } catch (IOException e) {\n   System.out.println(\"Error writing to file: \" + e.getMessage());\n  }\n\n  // Reading from a file\n  try (BufferedReader reader = new BufferedReader(new FileReader(\"example.txt\"))) {\n   String line;\n   while ((line = reader.readLine()) != null) {\n    System.out.println(line);\n   }\n  } catch (IOException e) {\n   System.out.println(\"Error reading from file: \" + e.getMessage());\n  }\n }\n}",
+            "output":"Hello, World!\nThis is a sample file.",
+            "explanation":"In this example, the program writes two lines of text to a file named 'example.txt' using BufferedWriter. It then reads the contents of the file using BufferedReader and prints each line to the console."
+
+        },
+        {
+            "id":33,
+            "category":"Collections Framework",
+            "topic":"Java Collections Framework",   
+            "description":"The Java Collections Framework is a unified architecture that provides a set of classes and interfaces for storing and manipulating groups of objects. It includes various data structures such as lists, sets, maps, and queues, each designed for specific use cases. The Collections Framework provides algorithms for sorting, searching, and manipulating collections, making it easier to work with groups of data.",
+            "code":"import java.util.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Creating a list\n  List<String> fruits = new ArrayList<>();\n  fruits.add(\"Apple\");\n  fruits.add(\"Banana\");\n  fruits.add(\"Orange\");\n\n  // Iterating through the list\n  for (String fruit : fruits) {\n   System.out.println(fruit);\n  }\n\n  // Creating a set\n  Set<Integer> numbers = new HashSet<>();\n  numbers.add(1);\n  numbers.add(2);\n  numbers.add(3);\n\n  // Iterating through the set\n  for (Integer number : numbers) {\n   System.out.println(number);\n  }\n }\n}",
+            "output":"Apple\nBanana\nOrange\n1\n2\n3",  
+            "explanation":"In this example, an ArrayList is used to store a list of fruits, and a HashSet is used to store a set of unique integers. The program demonstrates how to add elements to the collections and iterate through them to print their contents."
+        },
+        {
+            "id":34,
+            "category":"Static keyword and final keyword",
+            "topic":"Static keyword and final keyword in Java",
+            "description":"In Java, the 'static' keyword is used to define class-level variables and methods that belong to the class rather than to any specific instance. The 'final' keyword is used to define constants or prevent modification of variables, methods, or classes. Static variables are shared among all instances of a class, while final variables can only be assigned once.",
+            "code":"public class Main {\n public static int staticVariable = 10;\n public final int finalVariable = 20;\n\n public static void main(String[] args) {\n  System.out.println(\"Static variable: \" + staticVariable);\n  System.out.println(\"Final variable: \" + new Main().finalVariable);\n }\n}",
+            "output":"Static variable: 10\nFinal variable: 20",
+            "explanation":"In this example, 'staticVariable' is a class-level variable that can be accessed without creating an instance of the class. 'finalVariable' is an instance variable that cannot be modified after initialization."
+        },
+        {
+            "id":35,
+            "category":"Access Modifiers",
+            "topic":"Java Access Modifiers",
+            "description":"Access modifiers in Java are keywords that determine the visibility and accessibility of classes, methods, and variables. The four main access modifiers are: public (accessible from anywhere), protected (accessible within the same package and subclasses), default (accessible within the same package), and private (accessible only within the same class). Access modifiers help in encapsulating data and controlling access to class members.",
+            "code":"public class Main {\n public int publicVar = 1;\n protected int protectedVar = 2;\n int defaultVar = 3; // default access\n private int privateVar = 4;\n\n public static void main(String[] args) {\n  Main obj = new Main();\n  System.out.println(\"Public Variable: \" + obj.publicVar);\n  System.out.println(\"Protected Variable: \" + obj.protectedVar);\n  System.out.println(\"Default Variable: \" + obj.defaultVar);\n  System.out.println(\"Private Variable: \" + obj.privateVar);\n }\n}",
+            "output":"Public Variable: 1\nProtected Variable: 2\nDefault Variable: 3\nPrivate Variable: 4",
+            "explanation":"In this example, the 'Main' class defines variables with different access modifiers. The main method demonstrates that all variables can be accessed within the same class."
+
+        },
+        {
+            "id":36,
+            "category":"Nested Classes",
+            "topic":"Java Nested Classes",
+            "description":"Nested classes in Java are classes defined within another class. They can be categorized into static nested classes and non-static inner classes. Static nested classes can be accessed without an instance of the outer class, while inner classes require an instance of the outer class to be instantiated. Nested classes help in logically grouping classes that are only used in one place, increasing encapsulation and readability.",
+            "code":"public class OuterClass {\n static class StaticNestedClass {\n  void display() {\n   System.out.println(\"Inside Static Nested Class\");\n  }\n }\n\n class InnerClass {\n  void display() {\n   System.out.println(\"Inside Inner Class\");\n  }\n }\n\n public static void main(String[] args) {\n  // Creating an instance of the static nested class\n  OuterClass.StaticNestedClass staticNested = new OuterClass.StaticNestedClass();\n  staticNested.display();\n\n  // Creating an instance of the inner class\n  OuterClass outer = new OuterClass();\n  OuterClass.InnerClass inner = outer.new InnerClass();\n  inner.display();\n }\n}",
+            "output":"Inside Static Nested Class\nInside Inner Class",  
+            "explanation":"In this example, the 'OuterClass' contains a static nested class 'StaticNestedClass' and a non-static inner class 'InnerClass'. The main method demonstrates how to create instances of both types of nested classes and call their display methods."
+
+        },
+        {
+            "id":37,
+            "category":"Throws and Throw",
+            "topic":"Java Throws and Throw",
+            "description":"In Java, the 'throw' keyword is used to explicitly throw an exception from a method or a block of code. The 'throws' keyword is used in a method signature to declare that the method may throw one or more exceptions. This informs the caller of the method that they need to handle or propagate the declared exceptions.",
+            "code":"public class Main {\n // Method that throws an exception\n public static void riskyMethod() throws ArithmeticException {\n  throw new ArithmeticException(\"Explicitly thrown exception\");\n }\n\n public static void main(String[] args) {\n  try {\n   riskyMethod(); // Calling the method that may throw an exception\n  } catch (ArithmeticException e) {\n   System.out.println(\"Caught exception: \" + e.getMessage());\n  }\n }\n}",
+            "output":"Caught exception: Explicitly thrown exception",
+            "explanation":"In this example, the 'riskyMethod' explicitly throws an ArithmeticException using the 'throw' keyword. The method signature declares that it may throw this exception using the 'throws' keyword. In the main method, the exception is caught and handled in a try-catch block."
+        },
+        {
+            "id":38,
+            "category":"Custom Exceptions",
+            "topic":"Java Custom Exceptions",
+            "description":"In Java, custom exceptions are user-defined exceptions that extend the Exception class or its subclasses. They allow developers to create specific error conditions for their applications. Custom exceptions provide more meaningful error messages and can be used to handle specific scenarios in a program.",
+            "code":"public class CustomException extends Exception {\n public CustomException(String message) {\n  super(message);\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  try {\n   throw new CustomException(\"This is a custom exception\");\n  } catch (CustomException e) {\n   System.out.println(\"Caught custom exception: \" + e.getMessage());\n  }\n }\n}",
+            "output":"Caught custom exception: This is a custom exception",
+            "explanation":"In this example, a custom exception 'CustomException' is defined by extending the 'Exception' class. The main method throws an instance of this custom exception and catches it in a try-catch block."
+        },
+        {
+            "id":39,
+            "category":"Garbage Collection",
+            "topic":"Java Garbage Collection",
+            "description":"Garbage collection in Java is an automatic memory management process that reclaims memory occupied by objects that are no longer reachable or needed by the program. The Java Virtual Machine (JVM) includes a garbage collector that runs in the background, identifying and removing unused objects to free up memory. This helps prevent memory leaks and optimizes memory usage, allowing developers to focus on writing code without worrying about manual memory management.",
+            "code":"public class Main {\n public static void main(String[] args) {\n  // Creating an object\n  Main obj1 = new Main();\n  Main obj2 = new Main();\n\n  // Making obj1 eligible for garbage collection\n  obj1 = null;\n\n  // Suggesting garbage collection\n  System.gc();\n  System.out.println(\"Garbage collection suggested.\");\n }\n}",
+            "output":"Garbage collection suggested.",
+            "explanation":"In this example, two objects of the 'Main' class are created. By setting 'obj1' to null, it becomes eligible for garbage collection. The 'System.gc()' method is called to suggest that the JVM perform garbage collection, although it is not guaranteed to run immediately."
+        },
+        {
+            "id":40,
+            "category":"ArrayList And LinkedList",
+            "topic":"Java ArrayList and LinkedList",
+            "description":"ArrayList and LinkedList are two commonly used implementations of the List interface in Java. ArrayList is a resizable array that provides fast random access to elements but slower insertions and deletions, while LinkedList is a doubly-linked list that allows for efficient insertions and deletions but slower random access. The choice between the two depends on the specific use case and performance requirements.",
+            "code":"import java.util.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Using ArrayList\n  List<String> arrayList = new ArrayList<>();\n  arrayList.add(\"Apple\");\n  arrayList.add(\"Banana\");\n  arrayList.add(\"Orange\");\n  System.out.println(\"ArrayList: \" + arrayList);\n\n  // Using LinkedList\n  List<String> linkedList = new LinkedList<>();\n  linkedList.add(\"Dog\");\n  linkedList.add(\"Cat\");\n  linkedList.add(\"Rabbit\");\n  System.out.println(\"LinkedList: \" + linkedList);\n }\n}",
+            "output":"ArrayList: [Apple, Banana, Orange]\nLinkedList: [Dog, Cat, Rabbit]",
+            "explanation":"In this example, an ArrayList is created to store a list of fruits, and a LinkedList is created to store a list of animals. The contents of both lists are printed to the console."
+        },
+        {
+            "id":41,
+            "category":"HashSet and TreeSet and LinkedHashSet",
+            "topic":"Java HashSet, TreeSet, and LinkedHashSet",
+            "description":"HashSet, TreeSet, and LinkedHashSet are three implementations of the Set interface in Java. HashSet provides a set of elements without any specific order and does not allow duplicates. TreeSet maintains elements in sorted order using a tree structure. LinkedHashSet maintains insertion order of elements while providing fast access times.",
+            "code":"import java.util.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Using HashSet\n  Set<String> hashSet = new HashSet<>();\n  hashSet.add(\"Apple\");\n  hashSet.add(\"Banana\");\n  hashSet.add(\"Orange\");\n  System.out.println(\"HashSet: \" + hashSet);\n\n  // Using TreeSet\n  Set<String> treeSet = new TreeSet<>();\n  treeSet.add(\"Dog\");\n  treeSet.add(\"Cat\");\n  treeSet.add(\"Rabbit\");\n  System.out.println(\"TreeSet: \" + treeSet);\n\n  // Using LinkedHashSet\n  Set<String> linkedHashSet = new LinkedHashSet<>();\n  linkedHashSet.add(\"Red\");\n  linkedHashSet.add(\"Green\");\n  linkedHashSet.add(\"Blue\");\n  System.out.println(\"LinkedHashSet: \" + linkedHashSet);\n }\n}",
+            "output":"HashSet: [Apple, Banana, Orange]\nTreeSet: [Cat, Dog, Rabbit]\nLinkedHashSet: [Red, Green, Blue]",
+            "explanation":"In this example, a HashSet is created to store a list of fruits, a TreeSet is created to store a list of animals in sorted order, and a LinkedHashSet is created to store a list of colors in insertion order. The contents of all three sets are printed to the console."   
+        },{
+            "id":42,
+            "category":"HashMap,TreeMap and LinkedHashMap",
+            "topic":"Java HashMap, TreeMap, and LinkedHashMap",
+            "description":"HashMap, TreeMap, and LinkedHashMap are three implementations of the Map interface in Java. HashMap provides a key-value mapping without any specific order and allows null keys and values. TreeMap maintains keys in sorted order using a tree structure. LinkedHashMap maintains insertion order of key-value pairs while providing fast access times.",
+            "code":"import java.util.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Using HashMap\n  Map<String, Integer> hashMap = new HashMap<>();\n  hashMap.put(\"Apple\", 1);\n  hashMap.put(\"Banana\", 2);\n  hashMap.put(\"Orange\", 3);\n  System.out.println(\"HashMap: \" + hashMap);\n\n  // Using TreeMap\n  Map<String, Integer> treeMap = new TreeMap<>();\n  treeMap.put(\"Dog\", 1);\n  treeMap.put(\"Cat\", 2);\n  treeMap.put(\"Rabbit\", 3);\n  System.out.println(\"TreeMap: \" + treeMap);\n\n  // Using LinkedHashMap\n  Map<String, Integer> linkedHashMap = new LinkedHashMap<>();\n  linkedHashMap.put(\"Red\", 1);\n  linkedHashMap.put(\"Green\", 2);\n  linkedHashMap.put(\"Blue\", 3);\n  System.out.println(\"LinkedHashMap: \" + linkedHashMap);\n }\n}",
+            "output":"HashMap: {Apple=1, Banana=2, Orange=3}\nTreeMap: {Cat=2, Dog=1, Rabbit=3}\nLinkedHashMap: {Red=1, Green=2, Blue=3}",
+            "explanation":"In this example, a HashMap is created to store fruit names as keys and their quantities as values. A TreeMap is created to store animal names in sorted order with their quantities. A LinkedHashMap is created to store color names in insertion order with their quantities. The contents of all three maps are printed to the console."
+        },
+        {
+            "id":43,
+            "category":"Queue and Deque",
+            "topic":"Java Queue and Deque",
+            "description":"Queue and Deque are two interfaces in Java that represent different types of data structures. A Queue is a collection that follows the First-In-First-Out (FIFO) principle, where elements are added at the end and removed from the front. A Deque (Double-Ended Queue) allows elements to be added or removed from both ends, supporting both FIFO and Last-In-First-Out (LIFO) operations.",
+            "code":"import java.util.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Using Queue\n  Queue<String> queue = new LinkedList<>();\n  queue.add(\"Apple\");\n  queue.add(\"Banana\");\n  queue.add(\"Orange\");\n  System.out.println(\"Queue: \" + queue);\n  System.out.println(\"Removed from Queue: \" + queue.poll());\n\n  // Using Deque\n  Deque<String> deque = new LinkedList<>();\n  deque.addFirst(\"Dog\");\n  deque.addLast(\"Cat\");\n  deque.addLast(\"Rabbit\");\n  System.out.println(\"Deque: \" + deque);\n  System.out.println(\"Removed from Deque (front): \" + deque.pollFirst());\n  System.out.println(\"Removed from Deque (end): \" + deque.pollLast());\n }\n}",
+            "output":"Queue: [Apple, Banana, Orange]\nRemoved from Queue: Apple\nDeque: [Dog, Cat, Rabbit]\nRemoved from Deque (front): Dog\nRemoved from Deque (end): Rabbit",
+            "explanation":"In this example, a Queue is created using LinkedList to store fruit names, demonstrating FIFO behavior by removing the first element added. A Deque is also created using LinkedList to store animal names, demonstrating both FIFO and LIFO behavior by removing elements from both ends."
+        },
+        {
+            "id":44,
+            "category":"Iterator and ListIterator",
+            "topic":"Java Iterator and ListIterator",
+            "description":"Iterator and ListIterator are two interfaces in Java used to traverse and manipulate collections. An Iterator provides a way to iterate over a collection in a forward direction, allowing the removal of elements during iteration. A ListIterator extends the Iterator interface and provides additional functionality for traversing lists in both directions (forward and backward), as well as adding, removing, and modifying elements.",
+            "code":"import java.util.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Using Iterator\n  List<String> fruits = new ArrayList<>();\n  fruits.add(\"Apple\");\n  fruits.add(\"Banana\");\n  fruits.add(\"Orange\");\n\n  Iterator<String> iterator = fruits.iterator();\n  System.out.println(\"Using Iterator:\");\n  while (iterator.hasNext()) {\n   String fruit = iterator.next();\n   System.out.println(fruit);\n   if (fruit.equals(\"Banana\")) {\n    iterator.remove(); // Removing element during iteration\n   }\n  }\n  System.out.println(\"Fruits after removal: \" + fruits);\n\n  // Using ListIterator\n  List<String> animals = new ArrayList<>();\n  animals.add(\"Dog\");\n  animals.add(\"Cat\");\n  animals.add(\"Rabbit\");\n\n  ListIterator<String> listIterator = animals.listIterator();\n  System.out.println(\"\\nUsing ListIterator:\");\n  while (listIterator.hasNext()) {\n   String animal = listIterator.next();\n   System.out.println(animal);\n   if (animal.equals(\"Cat\")) {\n    listIterator.set(\"Lion\"); // Modifying element during iteration\n   }\n  }\n  System.out.println(\"Animals after modification: \" + animals);\n }\n}",
+            "output":"Using Iterator:\nApple\nBanana\nOrange\nFruits after removal: [Apple, Orange]\n\nUsing ListIterator:\nDog\nCat\nRabbit\nAnimals after modification: [Dog, Lion, Rabbit]",
+            "explanation":"In this example, an Iterator is used to traverse a list of fruits, removing 'Banana' during iteration. A ListIterator is used to traverse a list of animals, modifying 'Cat' to 'Lion' during iteration. The final contents of both lists are printed to the console."
+        },
+        {
+            "id":45,
+            "category":"Object class methods",
+            "topic":"Java Object Class Methods",
+            "description":"The Object class in Java is the root class from which all other classes inherit. It provides several important methods that can be overridden by subclasses to customize their behavior. Some of the commonly used methods in the Object class include equals(), hashCode(), toString(), clone(), and finalize(). These methods are essential for object comparison, representation, cloning, and garbage collection.",
+            "code":"public class Main {\n @Override\n public String toString() {\n  return \"This is an instance of Main class.\";\n }\n\n @Override\n public boolean equals(Object obj) {\n  if (this == obj) return true;\n  if (obj == null || getClass() != obj.getClass()) return false;\n  return true;\n }\n\n @Override\n public int hashCode() {\n  return 42; // Arbitrary constant for demonstration\n }\n\n public static void main(String[] args) {\n  Main obj1 = new Main();\n  Main obj2 = new Main();\n\n  System.out.println(obj1.toString());\n  System.out.println(\"obj1 equals obj2: \" + obj1.equals(obj2));\n  System.out.println(\"obj1 hashCode: \" + obj1.hashCode());\n  System.out.println(\"obj2 hashCode: \" + obj2.hashCode());\n }\n}",
+            "output":"This is an instance of Main class.\nobj1 equals obj2: true\nobj1 hashCode: 42\nobj2 hashCode: 42",
+            "explanation":"In this example, the 'Main' class overrides the toString(), equals(), and hashCode() methods from the Object class. The main method creates two instances of the Main class and demonstrates the overridden methods by printing their string representation, checking equality, and displaying their hash codes."
+        },
+        {
+            "id":46,
+            "category":"Math and Random and Date/Time classes",
+            "topic":"Java Math, Random, and Date/Time Classes",
+            "description":"Java provides several built-in classes for mathematical operations, generating random numbers, and handling date/time information. The Math class offers methods for basic mathematical functions like rounding, trigonometric calculations, and logarithmic operations. The Random class is used to generate pseudo-random numbers. The Date and Calendar classes are used for working with dates and times.",
+            "code":"import java.util.*;\nimport java.time.*;\n\npublic class Main {\n public static void main(String[] args) {\n  // Using Math class\n  System.out.println(\"Math.abs(-5): \" + Math.abs(-5));\n  System.out.println(\"Math.max(10, 20): \" + Math.max(10, 20));\n  System.out.println(\"Math.min(10, 20): \" + Math.min(10, 20));\n\n  // Using Random class\n  Random random = new Random();\n  System.out.println(\"Random number between 1-10: \" + (random.nextInt(10) + 1));\n\n  // Using Date and Calendar classes\n  Date date = new Date();\n  Calendar calendar = Calendar.getInstance();\n\n  System.out.println(\"Current date: \" + date);\n  System.out.println(\"Current time: \" + calendar.getTime());\n }\n}",
+            "output":"Math.abs(-5): 5\nMath.max(10, 20): 20\nMath.min(10, 20): 10\nRandom number between 1-10: [random number]\nCurrent date: [current date]\nCurrent time: [current time]",
+            "explanation":"In this example, the Math class is used to perform basic mathematical operations like absolute value, maximum and minimum values. The Random class is used to generate a random number between one and ten. The Date and Calendar classes are used to display the current date and time."
+        },
+        {
+           "id":47,
+           "category":"Multithreading",
+           "topic":"Java Multithreading",
+              "description":"Multithreading in Java is a programming technique that allows multiple threads to run concurrently within a single program. Each thread represents a separate path of execution, enabling efficient use of CPU resources and improving the performance of applications. Java provides built-in support for multithreading through the Thread class and the Runnable interface. Threads can be created by extending the Thread class or implementing the Runnable interface, and they can be managed using various methods such as start(), sleep(), join(), and synchronized blocks for thread safety.",
+              "code":"class MyThread extends Thread {\n @Override\n public void run() {\n  for (int i = 1; i <= 5; i++) {\n   System.out.println(Thread.currentThread().getName() + \" - Count: \" + i);\n   try {\n    Thread.sleep(500); // Sleep for 500 milliseconds\n   } catch (InterruptedException e) {\n    e.printStackTrace();\n   }\n  }\n }\n}\n\npublic class Main {\n public static void main(String[] args) {\n  MyThread thread1 = new MyThread();\n  MyThread thread2 = new MyThread();\n\n  thread1.start(); // Start first thread\n  thread2.start(); // Start second thread\n }\n}",
+                "output":"Thread-0 - Count: 1\nThread-1 - Count: 1\nThread-0 - Count: 2\nThread-1 - Count: 2\nThread-0 - Count: 3\nThread-1 - Count: 3\nThread-0 - Count: 4\nThread-1 - Count: 4\nThread-0 - Count: 5\nThread-1 - Count: 5",
+                "explanation":"In this example, a custom thread class 'MyThread' extends the Thread class and overrides the run() method to print the thread name and a count from 1 to 5, pausing for 500 milliseconds between each count. In the main method, two instances of 'MyThread' are created and started, demonstrating concurrent execution of multiple threads."
+        }
+    ],
+    "python":[
+        {
+            "id": 1,
+            "category": "Python Introduction",
+            "topic": "Python Introduction",
+            "description": "Python is a high-level, interpreted programming language with readable syntax, used for web development, data science, automation, and more.",
+            "code": "print('Hello, Python')",
+            "output": "Hello, Python",
+            "explanation": "The simplest Python program prints text using the built-in print() function."
+        },
+        {
+            "id": 2,
+            "category": "Python Setup",
+            "topic": "Installation & venv",
+            "description": "Install Python, use venv for isolated environments, and pip for package management.",
+            "code": "# Install via installer or package manager\n# Create virtualenv\npython -m venv env\n# Activate (Windows)\nenv\\Scripts\\activate\n# Install packages\npip install requests",
+            "output": "(env) C:\\> pip install requests",
+            "explanation": "A virtual environment keeps dependencies isolated per-project; install packages with pip."
+        },
+        {
+            "id": 3,
+            "category": "Variables",
+            "topic": "Python Variables",
+            "description": "Variables store values without explicit type declarations (dynamic typing).",
+            "code": "age = 25\nname = 'John'\nprint(age, name)",
+            "output": "25 John",
+            "explanation": "Python variables are created when first assigned and can hold any type."
+        },
+        {
+            "id": 4,
+            "category": "Data Types",
+            "topic": "Python Data Types",
+            "description": "Common types: int, float, str, bool, list, tuple, dict, set, None.",
+            "code": "number = 10\ntext = 'Hello'\npi = 3.14\nflag = True",
+            "output": "(no direct output)",
+            "explanation": "Python has built-in types and uses duck typing to work with them."
+        },
+        {
+            "id": 5,
+            "category": "Operators",
+            "topic": "Python Operators",
+            "description": "Arithmetic, comparison, logical, assignment, membership, and identity operators.",
+            "code": "a = 10\nb = 5\nprint(a + b)  # 15\nprint(a > b)  # True",
+            "output": "15\nTrue",
+            "explanation": "Operators perform arithmetic and logical operations on values."
+        },
+        {
+            "id": 6,
+            "category": "Type Conversion",
+            "topic": "Casting in Python",
+            "description": "Convert between types using int(), float(), str(), etc.",
+            "code": "n = '42'\nnum = int(n)\nprint(type(num), num)",
+            "output": "<class 'int'> 42",
+            "explanation": "Explicit conversion is done with constructor-style functions like int() and str()."
+        },
+        {
+            "id": 7,
+            "category": "Input/Output",
+            "topic": "Input and Print",
+            "description": "Read from stdin using input() and write using print().",
+            "code": "name = input('Enter your name: ')\nprint('Hello,', name)",
+            "output": "Enter your name: John\nHello, John",
+            "explanation": "input() returns a string; use int() to parse numbers."
+        },
+        {
+            "id": 8,
+            "category": "Conditionals",
+            "topic": "if / elif / else",
+            "description": "Control flow using if, elif, and else blocks with indentation.",
+            "code": "number = 10\nif number > 0:\n    print('Positive')\nelif number < 0:\n    print('Negative')\nelse:\n    print('Zero')",
+            "output": "Positive",
+            "explanation": "Indentation defines blocks; Python has no braces."
+        },
+        {
+            "id": 9,
+            "category": "For loops",
+            "topic": "for loops",
+            "description": "Iterate over sequences like lists, strings, ranges.",
+            "code": "for i in range(1, 6):\n    print('Iteration:', i)",
+            "output": "Iteration: 1\nIteration: 2\nIteration: 3\nIteration: 4\nIteration: 5",
+            "explanation": "range() produces a sequence used commonly in for loops."
+        },
+        {
+            "id": 10,
+            "category": "While loops",
+            "topic": "while loops",
+            "description": "Repeat while a condition is true; be careful to avoid infinite loops.",
+            "code": "i = 1\nwhile i <= 5:\n    print(i)\n    i += 1",
+            "output": "1\n2\n3\n4\n5",
+            "explanation": "Increment or change state inside the loop to avoid infinite loops."
+        },
+        {
+            "id": 11,
+            "category": "Functions",
+            "topic": "Defining Functions",
+            "description": "Define reusable behavior with def and return values.",
+            "code": "def greet(name):\n    return f'Hello, {name}!'\nprint(greet('Alice'))",
+            "output": "Hello, Alice!",
+            "explanation": "Functions encapsulate logic and can return values."
+        },
+        {
+            "id": 12,
+            "category": "Lambda & Functional",
+            "topic": "Lambda, map, filter",
+            "description": "Small anonymous functions and functional helpers like map() and filter().",
+            "code": "nums = [1,2,3]\nsquared = list(map(lambda x: x*x, nums))\nprint(squared)",
+            "output": "[1, 4, 9]",
+            "explanation": "Lambda creates short inline functions useful with map/filter."
+        },
+        {
+            "id": 13,
+            "category": "Lists",
+            "topic": "Python Lists",
+            "description": "Mutable ordered sequences; use append, pop, indexing and slicing.",
+            "code": "fruits = ['apple','banana','orange']\nfruits.append('grape')\nprint(fruits[0])",
+            "output": "apple",
+            "explanation": "Lists are versatile and commonly used for collections of items."
+        },
+        {
+            "id": 14,
+            "category": "Tuples",
+            "topic": "Python Tuples",
+            "description": "Immutable ordered sequences, useful for fixed collections.",
+            "code": "point = (10, 20)\nprint(point[0])",
+            "output": "10",
+            "explanation": "Tuples cannot be modified after creation."
+        },
+        {
+            "id": 15,
+            "category": "Dictionaries",
+            "topic": "Python Dicts",
+            "description": "Key-value mappings using {} and fast lookups by key.",
+            "code": "person = {'name':'Alice','age':30}\nprint(person['name'])",
+            "output": "Alice",
+            "explanation": "Dictionaries store data in key-value pairs."
+        },
+        {
+            "id": 16,
+            "category": "Sets",
+            "topic": "Python Sets",
+            "description": "Unordered collections of unique items useful for membership tests.",
+            "code": "s = set([1,2,2,3])\nprint(s)",
+            "output": "{1, 2, 3}",
+            "explanation": "Sets automatically remove duplicates."
+        },
+        {
+            "id": 17,
+            "category": "Strings",
+            "topic": "String Operations",
+            "description": "Strings are sequences with many built-in methods like .upper(), .split(), and slicing.",
+            "code": "msg = 'Hello, World!'\nprint(msg.upper())\nprint(len(msg))",
+            "output": "HELLO, WORLD!\n13",
+            "explanation": "Strings are immutable; methods return new string objects."
+        },
+        {
+            "id": 18,
+            "category": "File Handling",
+            "topic": "Read/Write Files",
+            "description": "Use open() with 'r'/'w' modes or context managers to handle files safely.",
+            "code": "with open('example.txt','w') as f:\n    f.write('Hello\\n')\nwith open('example.txt','r') as f:\n    print(f.read())",
+            "output": "Hello",
+            "explanation": "Context managers ensure files are closed automatically."
+        },
+        {
+            "id": 19,
+            "category": "Exception Handling",
+            "topic": "try / except / finally",
+            "description": "Handle runtime errors using try/except and optionally finally or else.",
+            "code": "try:\n    x = 1/0\nexcept ZeroDivisionError:\n    print('Division by zero')\nfinally:\n    print('Done')",
+            "output": "Division by zero\nDone",
+            "explanation": "Except blocks catch specific exceptions for graceful handling."
+        },
+        {
+            "id": 20,
+            "category": "Modules & Packages",
+            "topic": "Importing Modules",
+            "description": "Organize code into modules and packages; use import and from ... import.",
+            "code": "# in math_example.py\nimport math\nprint(math.sqrt(16))",
+            "output": "4.0",
+            "explanation": "Standard library modules provide common functionality."
+        },
+        {
+            "id": 21,
+            "category": "Comprehensions",
+            "topic": "List Comprehensions",
+            "description": "Compact way to create lists from iterables.",
+            "code": "squares = [x*x for x in range(5)]\nprint(squares)",
+            "output": "[0, 1, 4, 9, 16]",
+            "explanation": "Comprehensions are concise and often more readable than loops."
+        },
+        {
+            "id": 22,
+            "category": "Generators",
+            "topic": "Generators & yield",
+            "description": "Generators produce values lazily using yield, saving memory for large sequences.",
+            "code": "def count(n):\n    for i in range(n):\n        yield i\nfor v in count(3):\n    print(v)",
+            "output": "0\n1\n2",
+            "explanation": "Generators are iterators created with yield and support lazy evaluation."
+        },
+        {
+            "id": 23,
+            "category": "Decorators",
+            "topic": "Function Decorators",
+            "description": "Decorators wrap functions to modify behavior without changing their code.",
+            "code": "def debug(fn):\n    def wrapper(*args, **kwargs):\n        print('Calling', fn.__name__)\n        return fn(*args, **kwargs)\n    return wrapper\n@debug\ndef greet():\n    print('Hi')\ngreet()",
+            "output": "Calling greet\nHi",
+            "explanation": "Decorators are higher-order functions that return wrapped callables."
+        },
+        {
+            "id": 24,
+            "category": "OOP",
+            "topic": "Classes & Objects",
+            "description": "Define classes with __init__, methods and create instances using ClassName().",
+            "code": "class Person:\n    def __init__(self, name):\n        self.name = name\n    def greet(self):\n        print(f'Hello, {self.name}')\n\np = Person('Alice')\np.greet()",
+            "output": "Hello, Alice",
+            "explanation": "Python supports object-oriented programming with classes and instances."
+        },
+        {
+            "id": 25,
+            "category": "Inheritance",
+            "topic": "Class Inheritance",
+            "description": "Subclasses inherit attributes and methods from superclasses using class Sub(Super):",
+            "code": "class Animal:\n    def sound(self):\n        print('Animal sound')\nclass Dog(Animal):\n    def sound(self):\n        print('Dog barks')\nDog().sound()",
+            "output": "Dog barks",
+            "explanation": "Override methods in subclasses to change behavior."
+        },
+        {
+            "id": 26,
+            "category": "Concurrency",
+            "topic": "Threads & Processes",
+            "description": "Use threading for I/O-bound tasks and multiprocessing for CPU-bound tasks.",
+            "code": "import threading\ndef worker():\n    print('Worker')\nthreading.Thread(target=worker).start()",
+            "output": "Worker",
+            "explanation": "Python has threading and multiprocessing modules; GIL affects CPU-bound threading."
+        },
+        {
+            "id": 27,
+            "category": "Packaging",
+            "topic": "Virtualenv and pip",
+            "description": "Use virtual environments and pip to manage project dependencies.",
+            "code": "python -m venv env\n# activate env and then\npip install -r requirements.txt",
+            "output": "(env) C:\\> pip install -r requirements.txt",
+            "explanation": "Use a requirements.txt to pin project dependencies."
+        },
+        {
+            "id": 28,
+            "category": "Typing",
+            "topic": "Type Hints",
+            "description": "Static type annotations using the typing module (checked by tools like mypy).",
+            "code": "from typing import List\n\ndef greet(names: List[str]) -> None:\n    for n in names:\n        print('Hello,', n)\n\ngreet(['Alice','Bob'])",
+            "output": "Hello, Alice\nHello, Bob",
+            "explanation": "Type hints improve readability and enable static type checking with tools such as mypy."
+        },
+        {
+            "id": 29,
+            "category": "Dataclasses",
+            "topic": "@dataclass",
+            "description": "Lightweight classes for storing data without boilerplate using dataclasses.",
+            "code": "from dataclasses import dataclass\n\n@dataclass\nclass Point:\n    x: int\n    y: int\n\np = Point(1,2)\nprint(p)",
+            "output": "Point(x=1, y=2)",
+            "explanation": "Dataclasses auto-generate __init__, __repr__, and comparisons for simple data containers."
+        },
+        {
+            "id": 30,
+            "category": "Context Managers",
+            "topic": "with / __enter__ / __exit__",
+            "description": "Use 'with' for safe resource handling and create custom context managers by implementing __enter__ and __exit__.",
+            "code": "with open('example.txt','w') as f:\n    f.write('Hello')\n\nclass CM:\n    def __enter__(self):\n        print('enter')\n        return self\n    def __exit__(self, exc_type, exc, tb):\n        print('exit')\n\nwith CM():\n    print('inside')",
+            "output": "enter\ninside\nexit",
+            "explanation": "Context managers ensure deterministic setup and teardown for resources."
+        },
+        {
+            "id": 31,
+            "category": "Asyncio",
+            "topic": "async / await (asyncio)",
+            "description": "Asynchronous programming using async/await and the asyncio event loop for concurrency.",
+            "code": "import asyncio\n\nasync def say():\n    await asyncio.sleep(0.1)\n    print('Done')\n\nasyncio.run(say())",
+            "output": "Done",
+            "explanation": "async/await lets you write non-blocking code; use asyncio.run to run coroutines."
+        },
+        {
+            "id": 32,
+            "category": "Logging",
+            "topic": "logging",
+            "description": "Use the logging module for leveled logs and configurable handlers/formatters.",
+            "code": "import logging\nlogging.basicConfig(level=logging.INFO)\nlogging.info('Information')",
+            "output": "INFO:root:Information",
+            "explanation": "Logging replaces print statements for production-ready, controllable output."
+        },
+        {
+            "id": 33,
+            "category": "Testing",
+            "topic": "unittest / pytest",
+            "description": "Write unit tests with unittest or pytest to verify code behavior.",
+            "code": "# example with pytest\ndef add(a,b):\n    return a+b\n\ndef test_add():\n    assert add(2,3) == 5",
+            "output": "(pytest runs and passes)",
+            "explanation": "Testing frameworks automate running assertions and reporting failures."
+        },
+        {
+            "id": 34,
+            "category": "Regex",
+            "topic": "Regular Expressions",
+            "description": "Pattern matching and extraction using the re module.",
+            "code": "import re\nmatch = re.search(r'\\d+', 'abc123')\nprint(match.group())",
+            "output": "123",
+            "explanation": "re provides powerful text matching; use raw strings for patterns."
+        },
+        {
+            "id": 35,
+            "category": "Serialization",
+            "topic": "JSON & pickle",
+            "description": "Serialize/deserialize data with json for interoperability or pickle for Python objects.",
+            "code": "import json\nobj = {'a':1}\ns = json.dumps(obj)\nprint(json.loads(s))",
+            "output": "{'a': 1}",
+            "explanation": "Use json for cross-language data; avoid pickle for untrusted input."
+        },
+        {
+            "id": 36,
+            "category": "Databases",
+            "topic": "sqlite3",
+            "description": "Use the builtin sqlite3 for lightweight SQL storage.",
+            "code": "import sqlite3\ncon = sqlite3.connect(':memory:')\ncur = con.cursor()\ncur.execute('CREATE TABLE t(x)')\ncur.execute('INSERT INTO t VALUES (1)')\nprint(cur.execute('SELECT * FROM t').fetchall())",
+            "output": "[(1,)]",
+            "explanation": "sqlite3 is convenient for local storage and quick prototypes."
+        },
+        {
+            "id": 37,
+            "category": "HTTP",
+            "topic": "requests",
+            "description": "Make HTTP requests easily using the requests library.",
+            "code": "import requests\nr = requests.get('https://httpbin.org/get')\nprint(r.status_code)",
+            "output": "200",
+            "explanation": "requests simplifies API calls; handle timeouts and errors in production."
+        },
+        {
+            "id": 38,
+            "category": "CLI",
+            "topic": "argparse",
+            "description": "Build command-line interfaces with argparse for arguments and help messages.",
+            "code": "import argparse\nparser = argparse.ArgumentParser()\nparser.add_argument('--name')\nargs = parser.parse_args(['--name','Alice'])\nprint(args.name)",
+            "output": "Alice",
+            "explanation": "argparse handles parsing, types, defaults and help text for CLI tools."
+        },
+        {
+            "id": 39,
+            "category": "Env",
+            "topic": "Environment Variables",
+            "description": "Access configuration with os.environ and manage secrets with dotenv.",
+            "code": "import os\n# from dotenv import load_dotenv\n# load_dotenv()\nprint(os.environ.get('HOME'))",
+            "output": "(prints HOME or None)",
+            "explanation": "Keep secrets out of source and load them from environment variables or .env files."
+        },
+        {
+            "id": 40,
+            "category": "Packaging",
+            "topic": "pyproject.toml / packaging",
+            "description": "Use pyproject.toml to configure builds and tools and publish packages to PyPI.",
+            "code": "# Example: minimal pyproject.toml\n# [project]\n# name = 'mypkg'\n# version = '0.1.0'",
+            "output": "(manifest and build artifacts produced by build tools)",
+            "explanation": "pyproject.toml centralizes project metadata and build configuration."
+        },
+        {
+            "id": 41,
+            "category": "Stdlib Utilities",
+            "topic": "itertools & functools",
+            "description": "Utilities for efficient iteration and higher-order functions.",
+            "code": "import itertools\nprint(list(itertools.islice(itertools.count(1), 5)))",
+            "output": "[1, 2, 3, 4, 5]",
+            "explanation": "itertools and functools provide memory-efficient iteration helpers and function tools."
+        },
+        {
+            "id": 42,
+            "category": "Data Science",
+            "topic": "NumPy & Pandas (basics)",
+            "description": "Overview examples of NumPy arrays and Pandas DataFrames for data work.",
+            "code": "import numpy as np\nimport pandas as pd\na = np.array([1,2,3])\ndf = pd.DataFrame({'x':a})\nprint(df)",
+            "output": "   x\n0  1\n1  2\n2  3",
+            "explanation": "NumPy and Pandas are fundamental for numerical and tabular data analysis."
+        }
+    ],
+    "c": [
+        {
+            "id": 1,
+            "category": "C Introduction",
+            "topic": "C Introduction",
+            "description": "C is a procedural, compiled language widely used for systems programming and embedded development.",
+            "code": "#include <stdio.h>\nint main() {\n    printf(\"Hello, C\\n\");\n    return 0;\n}",
+            "output": "Hello, C",
+            "explanation": "Simple C program that prints text using printf and returns 0 from main."
+        },
+        {
+            "id": 2,
+            "category": "Setup",
+            "topic": "Compilation & gcc",
+            "description": "Compile C code with gcc: gcc -o prog prog.c; run with ./prog (or prog.exe on Windows).",
+            "code": "gcc -o hello hello.c\n./hello",
+            "output": "Hello, C",
+            "explanation": "Use gcc to compile and link C source files into an executable."
+        },
+        {
+            "id": 3,
+            "category": "Variables",
+            "topic": "Types & Declarations",
+            "description": "Primitive types: int, char, float, double; variables must be declared with types.",
+            "code": "int age = 25;\nchar c = 'A';\nfloat f = 3.14f;",
+            "output": "(no direct output)",
+            "explanation": "C uses static typing and requires explicit variable declarations."
+        },
+        {
+            "id": 4,
+            "category": "Pointers",
+            "topic": "Pointers & Memory",
+            "description": "Pointers reference memory addresses and are used for dynamic memory and arrays access.",
+            "code": "int x = 10;\nint *p = &x;\nprintf(\"%d\", *p);",
+            "output": "10",
+            "explanation": "*p dereferences the pointer to get the value stored at the address."
+        },
+        {
+            "id": 5,
+            "category": "Control Flow",
+            "topic": "if / switch / loops",
+            "description": "Standard control flow using if, switch, for, while and do-while statements.",
+            "code": "for(int i=0;i<3;i++) printf(\"%d\\n\", i);",
+            "output": "0\n1\n2",
+            "explanation": "for loop iterates with initializer; fprintf/printf used for output."
+        },
+        {
+            "id": 6,
+            "category": "Functions",
+            "topic": "Defining & Calling",
+            "description": "Declare functions before use or provide prototypes; pass by value (use pointers to modify).",
+            "code": "int add(int a, int b) { return a + b; }\nprintf(\"%d\", add(2,3));",
+            "output": "5",
+            "explanation": "Functions return values and can accept parameters; use pointers for output parameters."
+        },
+        {
+            "id": 7,
+            "category": "Arrays & Strings",
+            "topic": "C Strings & Arrays",
+            "description": "Arrays are contiguous memory; strings are char arrays terminated by null ('\\0').",
+            "code": "char s[] = \"hello\";\nprintf(\"%s\", s);",
+            "output": "hello",
+            "explanation": "C strings require careful handling to avoid buffer overflows."
+        },
+        {
+            "id": 8,
+            "category": "Structs",
+            "topic": "Structures",
+            "description": "Group related data using struct and access via dot or pointer arrow operator.",
+            "code": "struct Point { int x; int y; };\nstruct Point p = {1,2};\nprintf(\"%d %d\", p.x, p.y);",
+            "output": "1 2",
+            "explanation": "Structs are fundamental composite types in C."
+        },
+        {
+            "id": 9,
+            "category": "Preprocessor",
+            "topic": "Macros & Include",
+            "description": "Use #include for headers and #define for macros; be careful with macros side effects.",
+            "code": "#define SQR(x) ((x)*(x))\nprintf(\"%d\", SQR(3));",
+            "output": "9",
+            "explanation": "Macros are processed by the preprocessor before compilation."
+        },
+        {
+            "id": 10,
+            "category": "File I/O",
+            "topic": "fopen / fread / fwrite",
+            "description": "Use FILE* and fopen/fclose/fread/fwrite for file operations.",
+            "code": "FILE *f = fopen(\"out.txt\", \"w\");\nfprintf(f, \"Hello\");\nfclose(f);",
+            "output": "(writes 'Hello' to out.txt)",
+            "explanation": "Standard C file I/O uses the stdio library and FILE pointers."
+        },
+        {
+            "id": 11,
+            "category": "Memory",
+            "topic": "malloc / free / realloc",
+            "description": "Dynamic memory management using malloc, free and realloc from <stdlib.h>.",
+            "code": "int *p = malloc(sizeof(int)*3);\nif(p){ p[0]=1; p[1]=2; p[2]=3; }\nfree(p);",
+            "output": "(allocates and frees memory)",
+            "explanation": "Always check malloc return and free allocated memory to avoid leaks."
+        },
+        {
+            "id": 12,
+            "category": "Safety",
+            "topic": "Undefined Behavior & Safety",
+            "description": "Common UB causes: buffer overflow, use-after-free, integer overflow; avoid them for correctness.",
+            "code": "char s[3];\nstrcpy(s, \"toolong\"); // undefined behavior",
+            "output": "(undefined / crash)",
+            "explanation": "UB can lead to crashes and security vulnerabilities; always validate bounds."
+        },
+        {
+            "id": 13,
+            "category": "Concurrency",
+            "topic": "pthreads (POSIX Threads)",
+            "description": "Create threads using pthread_create and synchronize with pthread_join and mutexes.",
+            "code": "// pthread example pseudo\n// pthread_create(...);\n// pthread_join(...);",
+            "output": "(threads run concurrently)",
+            "explanation": "Pthreads provide low-level concurrency primitives on POSIX systems."
+        },
+        {
+            "id": 14,
+            "category": "Build",
+            "topic": "Makefile & Build Workflow",
+            "description": "Use Makefiles to describe build rules and automate compilation and linking.",
+            "code": "# simple Makefile\nall: hello\nhello: hello.c\n\tgcc -o hello hello.c",
+            "output": "(produces 'hello' executable)",
+            "explanation": "Makefiles simplify repetitive build commands and manage dependencies."
+        },
+        {
+            "id": 15,
+            "category": "Bitwise",
+            "topic": "Bitwise Operations",
+            "description": "Use bitwise operators (&, |, ^, ~, <<, >>) for masks and low-level manipulation.",
+            "code": "unsigned x = 5; // 0101\nunsigned y = x << 1; // 1010 (10)\nprintf(\"%u\", y);",
+            "output": "10",
+            "explanation": "Bitwise ops are useful for flags, masks, and performance-sensitive code."
+        },
+        {
+            "id": 16,
+            "category": "Signals",
+            "topic": "Signals & Handlers",
+            "description": "Handle asynchronous events with signal handlers using signal() or sigaction().",
+            "code": "#include <signal.h>\nvoid h(int s){ printf(\"sig %d\", s); }\nsignal(SIGINT, h);",
+            "output": "(prints signal number on Ctrl-C)",
+            "explanation": "Signals deliver asynchronous notifications; handlers should be simple and reentrant."
+        },
+        {
+            "id": 17,
+            "category": "Linking",
+            "topic": "Static vs Dynamic Linking",
+            "description": "Static linking embeds libraries in the binary; dynamic linking uses shared libraries at runtime.",
+            "code": "// compile static: gcc -static -o prog prog.c",
+            "output": "(binary built statically)",
+            "explanation": "Static produces larger binaries but fewer runtime dependencies; dynamic reduces size and shares code."
+        }
+    ],
+    "cpp": [
+        {
+            "id": 1,
+            "category": "C++ Introduction",
+            "topic": "C++ Introduction",
+            "description": "C++ is an extension of C with object-oriented features, templates, and the STL.",
+            "code": "#include <iostream>\nint main() { std::cout << \"Hello C++\n\"; return 0; }",
+            "output": "Hello C++",
+            "explanation": "C++ uses iostream for input/output and supports both procedural and OOP styles."
+        },
+        {
+            "id": 2,
+            "category": "Compilation",
+            "topic": "g++ & Compiler",
+            "description": "Compile with g++: g++ -std=c++17 -o prog prog.cpp; run ./prog.",
+            "code": "g++ -std=c++17 -o prog prog.cpp\n./prog",
+            "output": "Hello C++",
+            "explanation": "Use -std flag to specify C++ standard and link libraries as needed."
+        },
+        {
+            "id": 3,
+            "category": "OOP",
+            "topic": "Classes & Objects",
+            "description": "Define classes with constructors, destructors, and methods; use access specifiers.",
+            "code": "class Dog { public: void bark(){ std::cout<<\"Woof\"; } };\nDog d; d.bark();",
+            "output": "Woof",
+            "explanation": "C++ classes encapsulate data and behavior and support inheritance."
+        },
+        {
+            "id": 4,
+            "category": "STL",
+            "topic": "std::vector & Algorithms",
+            "description": "Use containers (vector, map, set) and algorithms from the STL for common tasks.",
+            "code": "#include <vector>\n#include <algorithm>\nstd::vector<int> v = {3,1,2};\nsort(v.begin(), v.end());\nfor(auto x:v) std::cout<<x;",
+            "output": "123",
+            "explanation": "STL provides efficient, generic containers and algorithms."
+        },
+        {
+            "id": 5,
+            "category": "Templates",
+            "topic": "Function & Class Templates",
+            "description": "Write generic code with templates to reuse across types.",
+            "code": "template<typename T> T add(T a, T b){ return a+b; }\nstd::cout<<add(1,2);",
+            "output": "3",
+            "explanation": "Templates enable compile-time polymorphism and generic programming."
+        },
+        {
+            "id": 6,
+            "category": "Memory",
+            "topic": "Smart Pointers",
+            "description": "Use unique_ptr and shared_ptr to manage lifetime and avoid leaks.",
+            "code": "#include <memory>\nauto p = std::make_unique<int>(42);\nstd::cout<<*p;",
+            "output": "42",
+            "explanation": "Smart pointers automate memory management and are preferred over raw new/delete."
+        },
+        {
+            "id": 7,
+            "category": "Exceptions",
+            "topic": "try / catch",
+            "description": "Handle errors with exceptions and RAII for safe resource management.",
+            "code": "try { throw std::runtime_error(\"err\"); } catch(const std::exception &e) { std::cout<<e.what(); }",
+            "output": "err",
+            "explanation": "Exceptions allow separating error handling from regular code flow."
+        },
+        {
+            "id": 8,
+            "category": "Lambdas",
+            "topic": "Lambda Functions",
+            "description": "Use lambdas for inline, anonymous functions used with algorithms.",
+            "code": "auto f = [](int x){ return x*x; };\nstd::cout<<f(3);",
+            "output": "9",
+            "explanation": "Lambdas provide concise function objects with captured context."
+        },
+        {
+            "id": 9,
+            "category": "File I/O",
+            "topic": "fstream",
+            "description": "Read and write files using ifstream and ofstream.",
+            "code": "#include <fstream>\nstd::ofstream out(\"out.txt\");\nout<<\"Hello\";\nout.close();",
+            "output": "(writes 'Hello' to out.txt)",
+            "explanation": "fstream supports C++ style file operations with RAII."
+        },
+        {
+            "id": 10,
+            "category": "Move Semantics",
+            "topic": "std::move & Rvalue References",
+            "description": "Transfer resources efficiently using move constructors and std::move to avoid copies.",
+            "code": "#include <utility>\nstd::string s = \"hello\";\nstd::string t = std::move(s);\n// s is now in a valid but unspecified state",
+            "output": "hello",
+            "explanation": "Moves transfer internal resources without deep copying, improving performance."
+        },
+        {
+            "id": 11,
+            "category": "RAII",
+            "topic": "RAII & Destructors",
+            "description": "Resource Acquisition Is Initialization ensures resources are tied to object lifetime.",
+            "code": "struct File { FILE* f; File(){ f=fopen(\"f\",\"w\"); } ~File(){ fclose(f); } };",
+            "output": "(file closed on destruction)",
+            "explanation": "RAII makes resource management safer and exception-friendly."
+        },
+        {
+            "id": 12,
+            "category": "Concurrency",
+            "topic": "std::thread & Mutex",
+            "description": "Use std::thread to run functions concurrently and mutexes for synchronization.",
+            "code": "#include <thread>\n#include <mutex>\nstd::mutex m;\nvoid f(){ std::lock_guard<std::mutex> g(m); }\nstd::thread t(f); t.join();",
+            "output": "(thread executed)",
+            "explanation": "Use high-level threading primitives and avoid data races with synchronization."
+        },
+        {
+            "id": 13,
+            "category": "Build",
+            "topic": "CMake Basics",
+            "description": "Use CMake to generate build files across platforms and manage targets and dependencies.",
+            "code": "# CMakeLists.txt\ncmake_minimum_required(VERSION 3.10)\nadd_executable(prog main.cpp)",
+            "output": "(build system files generated)",
+            "explanation": "CMake abstracts platform-specific build systems via a single configuration."
+        },
+        {
+            "id": 14,
+            "category": "Modern C++",
+            "topic": "constexpr & noexcept",
+            "description": "Use constexpr for compile-time computations and noexcept to indicate non-throwing functions.",
+            "code": "constexpr int sq(int x){ return x*x; }\nstatic_assert(sq(3)==9);",
+            "output": "(compile-time checks)",
+            "explanation": "These keywords enable safer and more optimized code when used appropriately."
+        },
+        {
+            "id": 15,
+            "category": "Algorithms",
+            "topic": "Advanced STL Algorithms",
+            "description": "Use transform, accumulate, partition and other algorithms for concise and efficient operations.",
+            "code": "#include <numeric>\nstd::vector<int> v={1,2,3};\nint s = std::accumulate(v.begin(), v.end(), 0);\nstd::cout<<s;",
+            "output": "6",
+            "explanation": "STL algorithms separate logic from container representation."
+        },
+        {
+            "id": 16,
+            "category": "Operators",
+            "topic": "Operator Overloading",
+            "description": "Define custom operator behavior for user-defined types (e.g., operator+).",
+            "code": "struct P{ int x; P operator+(const P&o)const{return {x+o.x};} };\nP a{1}, b{2}; std::cout<<(a+b).x;",
+            "output": "3",
+            "explanation": "Operator overloading enables intuitive syntax for custom types."
+        }
+    ],
+    "csharp": [
+        {
+            "id": 1,
+            "category": "C# Introduction",
+            "topic": "C# Introduction",
+            "description": "C# is a modern, object-oriented language primarily used with .NET for desktop, web and cloud apps.",
+            "code": "using System;\nclass Program { static void Main(){ Console.WriteLine(\"Hello C#\"); } }",
+            "output": "Hello C#",
+            "explanation": "C# programs run on .NET (CLR) and use System namespace for core functionality."
+        },
+        {
+            "id": 2,
+            "category": "Setup",
+            "topic": "dotnet CLI",
+            "description": "Use the dotnet CLI to create, build and run projects: dotnet new console, dotnet run.",
+            "code": "dotnet new console -o MyApp\ncd MyApp\ndotnet run",
+            "output": "Hello C#",
+            "explanation": "dotnet CLI scaffolds and runs .NET applications easily."
+        },
+        {
+            "id": 3,
+            "category": "Types",
+            "topic": "Value & Reference Types",
+            "description": "C# has value types (struct, primitive) and reference types (class, string).",
+            "code": "int x = 5;\nstring s = \"hi\";",
+            "output": "(no direct output)",
+            "explanation": "Understand copying vs referencing behavior when assigning types."
+        },
+        {
+            "id": 4,
+            "category": "OOP",
+            "topic": "Classes & Inheritance",
+            "description": "Define classes, inheritance, interfaces and use properties, methods and constructors.",
+            "code": "class Person{ public string Name { get; set; } }\nvar p = new Person{ Name = \"Alice\" }; Console.WriteLine(p.Name);",
+            "output": "Alice",
+            "explanation": "Properties are first-class members in C# and simplify encapsulation."
+        },
+        {
+            "id": 5,
+            "category": "LINQ",
+            "topic": "LINQ Queries",
+            "description": "Query collections with LINQ for concise filtering, mapping and aggregation.",
+            "code": "var nums = new[] {1,2,3}; var evens = nums.Where(n => n%2==0);",
+            "output": "(enumerable with values 2)",
+            "explanation": "LINQ provides SQL-like querying directly on collections."
+        },
+        {
+            "id": 6,
+            "category": "Async",
+            "topic": "async / await",
+            "description": "Write asynchronous code with async/await and Task for non-blocking operations.",
+            "code": "async Task Say(){ await Task.Delay(100); Console.WriteLine(\"Done\"); }",
+            "output": "Done",
+            "explanation": "async methods return Task or Task<T> and use await to pause without blocking."
+        },
+        {
+            "id": 7,
+            "category": "Delegates",
+            "topic": "Delegates & Events",
+            "description": "Use delegates as type-safe function pointers and events for pub-sub patterns.",
+            "code": "public delegate void Handler();\nHandler h = () => Console.WriteLine(\"Hi\"); h();",
+            "output": "Hi",
+            "explanation": "Delegates enable callbacks and event-driven programming."
+        },
+        {
+            "id": 8,
+            "category": "Exception Handling",
+            "topic": "try / catch / finally",
+            "description": "Catch exceptions with try/catch and release resources in finally or use using for disposables.",
+            "code": "try{ int x=1/0; } catch(DivideByZeroException){ Console.WriteLine(\"Divide by zero\"); }",
+            "output": "Divide by zero",
+            "explanation": "C# exceptions are object-based and support custom exception types."
+        },
+        {
+            "id": 9,
+            "category": "Data Access",
+            "topic": "ADO.NET / EF Core",
+            "description": "Access databases with ADO.NET or use Entity Framework Core for ORM-based data access.",
+            "code": "// Example: using EF Core to query DbContext\n// var items = db.Items.ToList();",
+            "output": "(query results)",
+            "explanation": "EF Core maps database tables to C# classes for easier data work."
+        },
+        {
+            "id": 10,
+            "category": "Generics",
+            "topic": "Generics",
+            "description": "Write type-safe, reusable code using generics for classes and methods.",
+            "code": "List<string> names = new List<string>{\"Alice\", \"Bob\"};\nConsole.WriteLine(names.Count);",
+            "output": "2",
+            "explanation": "Generics provide compile-time type safety and avoid boxing/unboxing."
+        },
+        {
+            "id": 11,
+            "category": "Language",
+            "topic": "Extension Methods & Records",
+            "description": "Add methods to existing types with extension methods; use records for immutable data carriers.",
+            "code": "public static class Ext { public static void Say(this string s){ Console.WriteLine(s); } }\n\nvar r = new Record { Name = \"A\" };\n\"hi\".Say();",
+            "output": "hi",
+            "explanation": "Extension methods extend types without modifying them; records simplify immutable DTOs."
+        },
+        {
+            "id": 12,
+            "category": "Safety",
+            "topic": "Nullable Reference Types",
+            "description": "Opt-in nullable reference types to catch null-related bugs at compile time.",
+            "code": "#nullable enable\nstring? maybe = null;\nif(maybe==null) Console.WriteLine(\"null\");",
+            "output": "null",
+            "explanation": "Nullable annotations help the compiler warn about possible null dereferences."
+        },
+        {
+            "id": 13,
+            "category": "Web",
+            "topic": "ASP.NET Core Quick Start",
+            "description": "Create web APIs using minimal APIs or controllers in ASP.NET Core.",
+            "code": "// Program.cs minimal API\nvar app = WebApplication.Create();\napp.MapGet(\"/\", () => \"Hello\");\napp.Run();",
+            "output": "Hello",
+            "explanation": "ASP.NET Core provides a fast and modular framework for building web apps and APIs."
+        },
+        {
+            "id": 14,
+            "category": "Architecture",
+            "topic": "Dependency Injection",
+            "description": "Use built-in DI container to register services and inject them into constructors.",
+            "code": "services.AddScoped<IMyService, MyService>();\npublic class HomeController { public HomeController(IMyService s){} }",
+            "output": "(service injected)",
+            "explanation": "DI promotes testability and loose coupling between components."
+        },
+        {
+            "id": 15,
+            "category": "LINQ",
+            "topic": "LINQ Advanced",
+            "description": "Advanced LINQ features: joins, grouping, projections and deferred execution.",
+            "code": "var q = items.Where(i=>i.IsActive).Select(i=>i.Name).ToList();",
+            "output": "(filtered list)",
+            "explanation": "LINQ enables expressive queries over in-memory collections and IQueryable providers."
+        },
+        {
+            "id": 16,
+            "category": "Pattern Matching",
+            "topic": "Records & Pattern Matching",
+            "description": "Use records with pattern matching for concise and expressive data handling.",
+            "code": "record Person(string Name, int Age);\nvar p = new Person(\"A\", 30);\nif(p is Person(var name, var age)) Console.WriteLine(name);",
+            "output": "A",
+            "explanation": "Pattern matching makes destructuring and conditional checks concise and readable."
+        }
+    ],
+    "sql": [
+        {
+            "id": 1,
+            "category": "SQL",
+            "topic": "SQL Basics",
+            "description": "Basic SQL commands for querying and manipulating databases.",
+            "code": "SELECT * FROM users WHERE age > 25;",
+            "output": "(filtered rows)",
+            "explanation": "SQL is used to interact with relational databases."
+        },
+        {
+            "id":2,
+            "category":"What is Sql?",
+            "topic":"SQL Definition",
+            "description": "SQL stands for Structured Query Language and is used to interact with relational databases.",
+            "code": "SELECT * FROM users;",
+            "output": "(all rows from user table)",
+            "explanation": "SQL is a standard language for managing and manipulating relational databases."
+        },
+        {
+           "id":3,
+           "category":"Database,Tables and Schemas",
+           "topic":"Database, Tables and Schemas",
+           "description":"A database is a structured collection of data. Tables are used to organize data into rows and columns. Schemas define the structure of the database.",
+              "code":"CREATE TABLE users (id INT PRIMARY KEY, name VARCHAR(100), age INT);",
+                "output":"(table created)",
+                "explanation":"Tables store data in a structured format, and schemas define how data is organized."
+        },
+        {
+            "id":4,
+            "category":"Select ,From and Where Clauses",
+            "topic":"Select, From and Where Clauses",
+            "description":"The SELECT statement is used to retrieve data from a database. The FROM clause specifies the table to query, and the WHERE clause filters the results based on conditions.",
+            "code":"SELECT name, age FROM users WHERE age > 30;",
+            "output":"(names and ages of users older than 30)",
+            "explanation":"Use SELECT to specify columns, FROM to specify the table, and WHERE to filter results."
+        },
+        {
+            "id":5,
+            "category":"Operators",
+            "topic":"SQL Operators",
+            "description":"SQL operators are used to perform operations on data. Common operators include =, <, >, <=, >=, !=, AND, OR, and LIKE.",
+            "code":"SELECT * FROM users WHERE age >= 18 AND name LIKE 'A%';",
+            "output":"(adult users with names starting with A)",    
+            "explanation":"Operators help filter and manipulate data in SQL queries."
+               },
+               {
+                "id":6,
+                "category":"Logical Operators",
+                "topic":"Logical Operators",
+                "description":"Logical operators are used to combine multiple conditions in SQL queries. Common logical operators include AND, OR, and NOT.",
+                "code":"SELECT * FROM users WHERE age > 25 OR name = 'John';",
+                "output":"(users older than 25 or named John)", 
+                "explanation":"Logical operators allow for complex filtering of query results."
+               },
+               {
+                "id":7,
+                "category":"Distinct and Order By",
+                "topic":"Distinct and Order By",
+                "description":"The DISTINCT keyword is used to return unique values in a query. The ORDER BY clause is used to sort the results in ascending or descending order.",
+                "code":"SELECT DISTINCT age FROM users ORDER BY age DESC;",
+                "output":"(unique ages sorted in descending order)",
+                "explanation":"DISTINCT removes duplicates, and ORDER BY sorts the results."
+               },
+               {
+                "id":8,
+                "category":"Limit and Offset",
+                "topic":"Limit and Offset",
+                "description":"The LIMIT clause is used to specify the maximum number of records to return. The OFFSET clause is used to skip a specified number of records before starting to return records.",
+                "code":"SELECT * FROM users LIMIT 10 OFFSET 5;",
+                "output":"(10 users starting from the 6th record)",
+                "explanation":"LIMIT and OFFSET are useful for pagination in query results."
+               },
+               {
+                "id":9,
+                "category":"Data types",
+                "topic":"SQL Data Types",
+                "description":"SQL supports various data types including INT, VARCHAR, DATE, BOOLEAN, and FLOAT.",
+                "code":"CREATE TABLE products (id INT, name VARCHAR(100), price FLOAT, available BOOLEAN);",
+                "output":"(table created with various data types)", 
+                "explanation":"Choosing appropriate data types is crucial for data integrity and performance."
+               },
+               {
+                "id":10,
+                "category":"Aggregate Functions",
+                "topic":"Aggregate Functions",
+                "description":"Aggregate functions perform calculations on a set of values and return a single value. Common aggregate functions include COUNT, SUM, AVG, MAX, and MIN.",
+                "code":"SELECT COUNT(*) AS total_users, AVG(age) AS average_age FROM users;",
+                "output":"(total number of users and average age)",
+                "explanation":"Aggregate functions summarize data for analysis and reporting."
+               },
+               {
+               "id":11,
+               "category":"String Functions",
+               "topic":"String Functions",
+                "description":"SQL provides various string functions to manipulate and analyze string data. Common string functions include CONCAT, SUBSTRING, LENGTH, UPPER, and LOWER.",
+                "code":"SELECT UPPER(name) AS uppercase_name, LENGTH(name) AS name_length FROM users;",
+                "output":"(names in uppercase and their lengths)",
+                "explanation":"String functions help in processing and transforming text data."
+               },
+               {
+                 "id":12,
+                 "category":"Date Functions",
+                    "topic":"Date Functions",
+                    "description":"SQL provides various date functions to manipulate and analyze date and time data. Common date functions include NOW, DATEADD, DATEDIFF, and EXTRACT.",
+                    "code":"SELECT NOW() AS current_time, EXTRACT(YEAR FROM birthdate) AS birth_year FROM users;",
+                    "output":"(current time and birth years of users)",
+                    "explanation":"Date functions help in handling and analyzing date/time data effectively."
+               },
+               {
+                "id":13,
+                "category":"Group By and Having",
+                "topic":"Group By and Having",
+                "description":"The GROUP BY clause is used to group rows that have the same values in specified columns. The HAVING clause is used to filter groups based on aggregate conditions.",
+                "code":"SELECT age, COUNT(*) AS count FROM users GROUP BY age HAVING COUNT(*) > 1;",
+                "output":"(ages with more than one user)",  
+                "explanation":"GROUP BY aggregates data, and HAVING filters those aggregates."
+               },
+               {
+                "id":14,
+                "category":"Inner join",
+                "topic":"Inner Join",
+                "description":"An INNER JOIN returns records that have matching values in both tables.",
+                "code":"SELECT users.name, orders.total FROM users INNER JOIN orders ON users.id = orders.user_id;",
+                "output":"(names and order totals for users with orders)",
+                "explanation":"INNER JOIN combines rows from two tables based on a related column."
+               },
+               {
+                "id":15,
+                "category":"Left join",
+                "topic":"Left Join",
+                "description":"A LEFT JOIN returns all records from the left table and matching records from the right table.",
+                "code":"SELECT users.name, orders.total FROM users LEFT JOIN orders ON users.id = orders.user_id;",
+                "output":"(names and order totals for all users, including those without orders)",
+                "explanation":"LEFT JOIN includes all rows from the left table, even if there are no matches in the right table."   
+               },
+               {
+                "id":16,
+                "category":"Right join",
+                "topic":"Right Join",
+                "description":"A RIGHT JOIN returns all records from the right table and matching records from the left table.",
+                "code":"SELECT users.name, orders.total FROM users RIGHT JOIN orders ON users.id = orders.user_id;",
+                "output":"(names and order totals for all orders, including those without users)",
+                "explanation":"RIGHT JOIN includes all rows from the right table, even if there are no matches in the left table."
+               },
+               {
+                "id":17,
+                "category":"Full Outer Join",
+                "topic":"Full Outer Join",
+                "description":"A FULL OUTER JOIN returns all records when there is a match in either left or right table.",
+                "code":"SELECT users.name, orders.total FROM users FULL OUTER JOIN orders ON users.id = orders.user_id;",
+                "output":"(names and order totals for all users and orders)",
+                "explanation":"FULL OUTER JOIN combines results of both LEFT and RIGHT joins."
+               },
+               {
+                "id":18,
+                "category":"Cross Join",
+                "topic":"Cross Join",
+                "description":"A CROSS JOIN returns the Cartesian product of the two tables.",
+                "code":"SELECT users.name, orders.total FROM users CROSS JOIN orders;",
+                "output":"(all combinations of users and orders)",
+                "explanation":"CROSS JOIN pairs each row from the first table with all rows from the second table."
+               },
+               {
+                "id":19,
+                "category":"Self join",
+                "topic":"Self Join",    
+                "description":"A SELF JOIN is a regular join but the table is joined with itself.",
+                "code":"SELECT A.name AS employee, B.name AS manager FROM employees A JOIN employees B ON A.manager_id = B.id;",
+                "output":"(employees and their managers)",
+                "explanation":"Self joins are useful for hierarchical data within the same table."
+               },
+               {
+                "id":20,
+                "category":"Union and Union All",
+                "topic":"Union and Union All",
+                "description":"The UNION operator combines the result sets of two or more SELECT statements, removing duplicates. UNION ALL includes duplicates.",
+                "code":"SELECT name FROM users_2022 UNION SELECT name FROM users_2023;",
+                "output":"(unique names from both years)",
+                "explanation":"UNION merges results while eliminating duplicates; UNION ALL retains all records."
+               },
+               {
+                "id":21,
+                "category":"Single row subqueries",
+                "topic":"Single Row Subqueries",
+                "description":"A single row subquery returns one row and one column, often used in WHERE or HAVING clauses.",
+                "code":"SELECT name FROM users WHERE age = (SELECT MAX(age) FROM users);",
+                "output":"(name of the oldest user)",
+                "explanation":"Single row subqueries provide a single value for comparison in the outer query."
+               },
+               {
+                "id":22,
+                "category":"Multi-row subqueries",
+                "topic":"Multi-Row Subqueries",
+                "description":"A multi-row subquery returns multiple rows and is often used with IN, ANY, or ALL operators.",
+                "code":"SELECT name FROM users WHERE age IN (SELECT age FROM users WHERE age > 30);",
+                "output":"(names of users older than 30)",  
+                "explanation":"Multi-row subqueries allow filtering based on multiple values returned by the subquery."
+               },
+               {
+                "id":23,
+                "category":"Correlated subqueries",
+                "topic":"Correlated Subqueries",    
+                "description":"A correlated subquery references columns from the outer query and is executed for each row of the outer query.",
+                "code":"SELECT name FROM users u1 WHERE age > (SELECT AVG(age) FROM users u2 WHERE u1.id != u2.id);",
+                "output":"(names of users older than the average age)",
+                "explanation":"Correlated subqueries depend on the outer query for their values."
+               },
+               {
+                "id":24,
+                "category":"Views",
+                "topic":"Views",
+                "description":"A view is a virtual table based on the result set of a SQL query.",
+                "code":"CREATE VIEW adult_users AS SELECT * FROM users WHERE age >= 18;",
+                "output":"(view created)",
+                "explanation":"Views simplify complex queries and enhance security by restricting data access."
+               },
+               {
+                "id":25,
+                "category":"Indexes",
+                "topic":"Indexes",
+                "description":"An index improves the speed of data retrieval operations on a database table.",
+                "code":"CREATE INDEX idx_age ON users(age);",
+                "output":"(index created)",
+                "explanation":"Indexes enhance query performance but may slow down write operations."
+               },
+               {
+                "id":26,
+                "category":"Transactions",
+                "topic":"Transactions",
+                "description":"A transaction is a sequence of operations performed as a single logical unit of work.",
+                "code":"BEGIN TRANSACTION;\nUPDATE accounts SET balance = balance - 100 WHERE id = 1;\nUPDATE accounts SET balance = balance + 100 WHERE id = 2;\nCOMMIT;",
+                "output":"(transaction committed)",
+                "explanation":"Transactions ensure data integrity and consistency."
+               },
+               {
+                "id":27,
+                "category":"Stored procedures",
+                "topic":"Stored Procedures",
+                "description":"A stored procedure is a precompiled collection of SQL statements that can be executed as a single unit.",
+                "code":"CREATE PROCEDURE GetAdultUsers AS SELECT * FROM users WHERE age >= 18;",
+                "output":"(stored procedure created)",
+                "explanation":"Stored procedures encapsulate logic and improve performance by reducing network traffic."
+               },
+               {
+                "id":28,
+                "category":"Triggers",
+                "topic":"Triggers",
+                "description":"A trigger is a set of SQL statements that automatically executes in response to certain events on a table.",
+                "code":"CREATE TRIGGER trg_after_insert ON users AFTER INSERT AS PRINT 'New user added';",
+                "output":"(trigger created)",
+                "explanation":"Triggers enforce business rules and maintain audit trails."
+               },
+               {
+                "id":29,
+                "category":"Normalization",
+                "topic":"Normalization",
+                "description":"Normalization is the process of organizing data to reduce redundancy and improve data integrity.",
+                "code":"-- Example: 1NF, 2NF, 3NF principles applied in table design",
+                "output":"(normalized database schema)",
+                "explanation":"Normalization involves decomposing tables to eliminate anomalies and ensure efficient data storage."
+               },
+               {
+                "id":30,
+                "category":"Denormalization",
+                "topic":"Denormalization",
+                "description":"Denormalization is the process of combining tables to improve read performance at the cost of write performance and data redundancy.",
+                "code":"-- Example: combining user and order tables for faster read access",
+                "output":"(denormalized database schema)",
+                "explanation":"Denormalization is used in scenarios where read performance is prioritized over data integrity."
+               },
+               {
+                "id":31,
+                "category":"Backup and Recovery",
+                "topic":"Backup and Recovery",
+                "description":"Backup and recovery strategies ensure data protection and availability in case of failures.",
+                "code":"-- Example: SQL commands for backing up and restoring databases",
+                "output":"(database backup created/restored)",
+                "explanation":"Regular backups and tested recovery plans are essential for data safety."
+               },
+               {
+                "id":32,
+                "category":"DDL commands",
+                "topic":"Data Definition Language (DDL) Commands",
+                
+                "description":"DDL commands are used to define and manage database structures, including CREATE, ALTER, DROP, and TRUNCATE.",
+                "code":"CREATE TABLE employees (id INT, name VARCHAR(100));\nALTER TABLE employees ADD COLUMN age INT;\nDROP TABLE employees;",
+                "output":"(table created, altered, and dropped)",
+                "explanation":"DDL commands modify the database schema and structure."
+               },
+               {
+                "id":33,
+                "category":"DML commands",
+                "topic":"Data Manipulation Language (DML) Commands",
+                "description":"DML commands are used to manipulate data within database tables, including SELECT, INSERT, UPDATE, and DELETE.",
+                "code":"INSERT INTO users (name, age) VALUES ('Alice', 30);\nUPDATE users SET age = 31 WHERE name = 'Alice';\nDELETE FROM users WHERE name = 'Alice';",
+                "output":"(data inserted, updated, and deleted)",
+                "explanation":"DML commands are essential for managing the data stored in the database."
+               },{
+                "id":34,
+                "category":"DCL commands",
+                "topic":"Data Control Language (DCL) Commands",
+                "description":"DCL commands are used to control access to data within the database, including GRANT and REVOKE.",
+                "code":"GRANT SELECT ON users TO readonly_user;\nREVOKE SELECT ON users FROM readonly_user;",
+                "output":"(permissions granted and revoked)",
+                "explanation":"DCL commands manage user permissions and ensure data security."
+               },
+               {
+                "id":35,
+                "category":"TCL commands",
+                "topic":"Transaction Control Language (TCL) Commands",
+                "description":"TCL commands are used to manage transactions within the database, including COMMIT, ROLLBACK, and SAVEPOINT.",
+                "code":"BEGIN TRANSACTION;\nUPDATE accounts SET balance = balance - 100 WHERE id = 1;\nSAVEPOINT sp1;\nUPDATE accounts SET balance = balance + 100 WHERE id = 2;\nROLLBACK TO sp1;\nCOMMIT;",
+                "output":"(transaction managed with savepoint and rollback)",
+                "explanation":"TCL commands ensure data integrity during transaction processing."
+               },
+               {
+                "id":36,
+                "category":"Primary keys",
+                "topic":"Primary Keys",
+                "description":"A primary key is a unique identifier for each record in a database table.",
+                "code":"CREATE TABLE users (id INT PRIMARY KEY, name VARCHAR(100));",
+                "output":"(table created with primary key)",
+                "explanation":"Primary keys enforce entity integrity by ensuring each record is unique."
+               },
+               {
+                "id":37,
+                "category":"Foreign keys",
+                "topic":"Foreign Keys",
+                "description":"A foreign key is a field in one table that uniquely identifies a row of another table, establishing a relationship between the two tables.",
+                "code":"CREATE TABLE orders (order_id INT PRIMARY KEY, user_id INT, FOREIGN KEY (user_id) REFERENCES users(id));",
+                "output":"(table created with foreign key)",
+                "explanation":"Foreign keys enforce referential integrity between related tables."
+               },
+               {
+                "id":38,
+                "category":"Unique keys",
+                "topic":"Unique Keys",
+                "description":"A unique key constraint ensures that all values in a column are distinct from one another.",
+                "code":"CREATE TABLE employees (id INT PRIMARY KEY, email VARCHAR(100) UNIQUE);",
+                "output":"(table created with unique key)",
+                "explanation":"Unique keys prevent duplicate values in specified columns, ensuring data uniqueness."
+               },
+               {
+                "id":39,
+                "category":"Check constraints",
+                "topic":"Check Constraints",
+                "description":"A check constraint ensures that all values in a column satisfy a specific condition.",
+                "code":"CREATE TABLE products (id INT PRIMARY KEY, price FLOAT CHECK (price > 0));",
+                "output":"(table created with check constraint)",
+                "explanation":"Check constraints enforce domain integrity by restricting the values that can be stored in a column."
+               },
+               {
+                "id":40,
+                "category":"Default constraints",
+                "topic":"Default Constraints",
+                "description":"A default constraint provides a default value for a column when no value is specified during an insert operation.",
+                "code":"CREATE TABLE orders (id INT PRIMARY KEY, order_date DATETIME DEFAULT GETDATE());",
+                "output":"(table created with default constraint)",
+                "explanation":"Default constraints ensure that columns have valid data even when no explicit value is provided."
+               },
+               {
+                "id":41,
+                "category":"Null and Not Null",
+                "topic":"NULL and NOT NULL Constraints",
+                "description":"NULL allows a column to have no value, while NOT NULL ensures that a column must always have a value.",
+                "code":"CREATE TABLE customers (id INT PRIMARY KEY, name VARCHAR(100) NOT NULL, email VARCHAR(100) NULL);",
+                "output":"(table created with NULL and NOT NULL constraints)",
+                "explanation":"NULL and NOT NULL constraints enforce data integrity by controlling the presence of values in columns."
+               },
+               {
+                "id":42,
+                "category":"Super keys",
+                "topic":"Super Keys",
+                "description":"A super key is a set of one or more columns that can uniquely identify a row in a table.",
+                "code":"-- Example: {id}, {id, name} are super keys in a users table",
+                "output":"(super keys identified)",
+                "explanation":"Super keys may contain additional attributes beyond what is necessary for unique identification."
+               },
+               {
+                "id":43,
+                "category":"Candidate keys",
+                "topic":"Candidate Keys",
+                "description":"A candidate key is a minimal super key that can uniquely identify a row in a table.",
+                "code":"-- Example: {id} is a candidate key in a users table",
+                "output":"(candidate keys identified)",
+                "explanation":"Candidate keys are potential primary keys for a table."
+               },
+               {
+                "id":44,
+                "category":"Composite keys",
+                "topic":"Composite Keys",
+                "description":"A composite key is a primary key that consists of two or more columns to uniquely identify a row in a table.",
+                "code":"CREATE TABLE order_items (order_id INT, product_id INT, quantity INT, PRIMARY KEY (order_id, product_id));",
+                "output":"(table created with composite primary key)",
+                "explanation":"Composite keys are used when a single column is insufficient for unique identification."
+               },
+               {
+                "id":45,
+                "category":"Over() clause with partition by",
+                "topic":"Over() Clause with Partition By",
+                "description":"The OVER() clause with PARTITION BY allows you to perform calculations across a set of rows related to the current row.",
+                "code":"SELECT id, name, salary, ROW_NUMBER() OVER (PARTITION BY department ORDER BY salary DESC) AS rank FROM employees;",
+                "output":"(rows ranked within each department)",
+                "explanation":"The PARTITION BY clause divides the result set into partitions for the OVER() clause."
+               },
+               {
+                "id":46,
+                "category":"Lead() and Lag() functions",
+                "topic":"LEAD() and LAG() Functions",
+                "description":"LEAD() and LAG() functions allow you to access data from subsequent or preceding rows in the result set.",
+                "code":"SELECT id, name, salary, LEAD(salary) OVER (ORDER BY salary) AS next_salary, LAG(salary) OVER (ORDER BY salary) AS prev_salary FROM employees;",
+                "output":"(next and previous salaries for each employee)",
+                "explanation":"LEAD() retrieves data from the next row, while LAG() retrieves data from the previous row."
+               },
+               {
+                "id":47,
+                "category":"Rank()",
+                "topic":"RANK() Function",
+                "description":"The RANK() function assigns a  rank to each row within a partition of a result set, with gaps in ranking for ties.",
+                "code":"SELECT id, name, salary, RANK() OVER (ORDER BY salary DESC) AS rank FROM employees;",
+                "output":"(employees ranked by salary with gaps for ties)",
+                "explanation":"RANK() provides a ranking of rows, assigning the same rank to tied values and skipping subsequent ranks."
+               },
+               {
+                "id":48,
+                "category":"Dense_Rank()",
+                "topic":"DENSE_RANK() Function",
+                "description":"The DENSE_RANK() function assigns a rank to each row within a partition of a result set, without gaps in ranking for ties.",
+                "code":"SELECT id, name, salary, DENSE_RANK() OVER (ORDER BY salary DESC) AS dense_rank FROM employees;",
+                "output":"(employees ranked by salary without gaps for ties)",
+                "explanation":"DENSE_RANK() provides a ranking of rows, assigning the same rank to tied values and not skipping subsequent ranks."  
+               },
+               {
+                "id":49,
+                "category":"Percent_Rank()",
+                "topic":"PERCENT_RANK() Function",
+                "description":"The PERCENT_RANK() function calculates the relative rank of a row within a partition as a percentage.",
+                "code":"SELECT id, name, salary, PERCENT_RANK() OVER (ORDER BY salary) AS percent_rank FROM employees;",
+                "output":"(employees' percent rank based on salary)",
+                "explanation":"PERCENT_RANK() computes the rank of a row as a percentage of the total number of rows in the partition."
+               },
+               {
+                "id":50,
+                "category":"Row_Number()",
+                "topic":"ROW_NUMBER() Function",
+                "description":"The ROW_NUMBER() function assigns a unique sequential integer to rows within a partition of a result set.",
+                "code":"SELECT id, name, salary, ROW_NUMBER() OVER (ORDER BY salary DESC) AS row_num FROM employees;",
+                "output":"(employees with unique row numbers based on salary)", 
+                "explanation":"ROW_NUMBER() provides a unique identifier for each row in the result set, ordered by the specified criteria."
+               }
+               
+
+    ],
+    "java_Script":[
+
+    ],
+    "Html&&CSS":[
+
+    ],
+    "ReactJs":[
+
+    ],
+    "SpringBoot":[
+
+    ],
+    "DataScience":[
+
+    ]
+   
+  
+}
